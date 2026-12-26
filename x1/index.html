@@ -298,7 +298,7 @@
     <tbody>
       <tr><td class="num">1</td><td>Pick the straightest boards and cut. Two side frames, then end rails and joists. Rip the panel strips. Steps 1–4.</td><td>The box stands, the six joists are in, and the panel strips are set aside.</td></tr>
       <tr><td class="num">2</td><td>Level, end panels, three plywood pieces, sand the seams, then the push test. Steps 5–8.</td><td>The top is flush, and you know if the frame leans.</td></tr>
-      <tr><td class="num">3</td><td>Outline, the steel plates, the egg-crate, then assemble the machine on the deck. Steps 9–12.</td><td>The ring is together on the plywood. The bed still lifts off.</td></tr>
+      <tr><td class="num">3</td><td>Outline, the steel plates, the egg-crate, then assemble the machine on the deck. Steps 9–12.</td><td>The ring is together on the plywood. The steel bed stays in place.</td></tr>
       <tr><td class="num">4</td><td>Hook-up and buffer. Chiller, exhaust, level, push test again, smoke test. Step 13.</td><td>You can leave it for the night.</td></tr>
     </tbody>
   </table>
@@ -316,10 +316,13 @@
   <div class="bed-note">
     <p>The bed is two 1.5 mm steel fire plates, each 1200 × 1200 mm, with two laser-cut steel egg-crate panels on top. Each panel is 1200 × 1200 mm, 24 blades and 7 ribs, 38 mm tall. The blades and ribs interlock, and nothing is fastened between them. The Bed tab has the model and the cut files.</p>
     <p>The stack is about 40 mm: 38 mm of egg-crate on a 1.5 mm plate. Z travel is about 80 mm. It is not yet known whether focus height is measured from the machine bottom, so a way to raise or lower the machine may be needed. That question is still open with ACMER.</p>
-    <p>Lay the two plates on the open frame and fix them to it. Set the two egg-crate panels on top, side by side, and fasten them through the bottom or with semi-permanent clips. Nothing is fastened in the work area.</p>
+    <p>Before any steel is cut: the current egg-crate panels and fire plates are 2400 × 1200 mm, which is smaller than a 4×8 sheet (2440 × 1220 mm) and the 2450 × 1250 mm work area. Measure the real inside frame opening, then size the plates and the egg-crate to at least 2440 × 1220 mm (ideally the full work area), and overlap or cover the center plate seam.</p>
+    <p>Lay the two plates on the solid plywood deck and fix them to it. Set the two egg-crate panels on top, side by side, and fasten them through the bottom or with semi-permanent clips. Nothing is fastened in the work area.</p>
     <p>The six levelers level the deck. After the panels are on, check the head height at the corners and the middle.</p>
-    <p>The CNC waste board is later: two pieces of ¾ in MDF, about 48 × 48 in, screwed along the joist lines. The panels and the plates come off for CNC and for cleaning. Buy the MDF on CNC day.</p>
-    <p>The machine is 2834 × 1630 × 341 mm (111.6 × 64.2 × 13.4 in) and about 550 lb. It has an open bottom and no feet. This deck is 113.5 × 66 in, so the ring sits fully on the plywood, about 0.95 in in from each end and 0.9 in in from each long side.</p>
+    <p><strong>One fixed bed for every job.</strong> The steel egg-crate bed stays in place for the 120W diode, the 4W IR, and the 200W CNC. Add low corner origin stops at the work origin, below head clearance, so a 4×8 sheet registers the same way every time.</p>
+    <p><strong>CNC hold-down on the steel grid:</strong> use low clamps, or screws into short wood strips dropped into grid cells in waste areas only, with the screw tips below the tooth valleys. Use the CNC for blind pockets and dados that stop at least 1 mm shy of the bottom face; do not through-profile on the spindle. Do not lay ¾ in MDF on the teeth unless a Z-clearance measurement confirms there is room.</p>
+    <p><strong>Cleanout:</strong> after every CNC job, and before any laser job, vacuum the CNC chips and dust off the fire plates through the cells with a crevice tool.</p>
+    <p>The machine is 2840 × 1635 × 341 mm (111.8 × 64.4 × 13.4 in) and about 550 lb. It has an open bottom and no feet. This deck is 113.5 × 66 in, so the ring sits fully on the plywood, about 0.84 in in from each end and 0.81 in in from each long side.</p>
   </div>
   <p class="meta" style="margin-top:12px">Tools: a circular saw and a 4 ft straightedge, a drill with a long ½ bit and a Torx bit, a wrench, a level, clamps, shim stock, and sawhorses. A table saw is not required.</p>
 </section>
@@ -348,13 +351,15 @@
       <tr><td>3½ in structural screws</td><td class="num">About 60</td><td>Rails, joists, lower ring</td></tr>
       <tr><td>#8 × 2 in plywood screws</td><td class="num">About 170–220</td><td>Plywood to the frame, plus two screws into each leg top. 2 in still has bite after the sheet.</td></tr>
       <tr><td>½ × 6 in carriage bolts, washers, nuts</td><td class="num">28 (use 26)</td><td>Washer and nut on the inside face of the leg. On the top rail they sit 2 in and 4¼ in below the rail top. 6 in leaves thread past the 1.5 in rail and the 3.5 in leg.</td></tr>
-      <tr><td>Steel swivel levelers, at least 1,000 lb, with a pad</td><td class="num">6</td><td>One per leg. Measure mid-travel before you cut.</td></tr>
+      <tr><td>Fixed ½"-13 heavy-duty steel swivel leveling feet, at least 1,000 lb each</td><td class="num">6</td><td>One per leg, threaded into a ½"-13 tee nut in the leg end. Not casters: the stand does not roll. Measure mid-travel before you cut. Example: McMaster-Carr 6111K182, 3,750 lb, $14.22 each.</td></tr>
+      <tr><td>½"-13 tee nuts for the leg ends</td><td class="num">6</td><td>One hammered into the bottom of each 4×4 leg</td></tr>
       <tr><td>Felt or rubber pads</td><td class="num">6</td><td>Under every foot, on the coated slab</td></tr>
       <tr><td>Wood glue</td><td class="num">1</td><td>Joists, rails, and the plywood top</td></tr>
       <tr><td>4 ft straightedge and shim stock</td><td class="num">1</td><td>Seam check on the top</td></tr>
       <tr><td>Steel fire plate</td><td class="num">2</td><td>1200 × 1200 mm, 16 ga</td></tr>
       <tr><td>Egg-crate steel panel</td><td class="num">2</td><td>1200 × 1200 mm, 1/8 in steel, laser cut from the Bed files</td></tr>
-      <tr><td>¾ in MDF, 4×8</td><td class="num">Later</td><td>CNC waste board only. Two pieces, about 48 × 48. Buy it on CNC day.</td></tr>
+      <tr><td>Short wood strips and low clamps</td><td class="num">As needed</td><td>CNC hold-down on the steel grid, in waste areas only. The egg-crate stays in place for CNC.</td></tr>
+      <tr><td>Low corner origin stops</td><td class="num">2</td><td>At the work origin, below head clearance, for repeatable 4×8 sheet registration</td></tr>
     </tbody>
   </table></div>
   <h3>Tools</h3>
@@ -372,7 +377,10 @@
     <li>About 48 in of clear aisle along one long side.</li>
     <li>Two people for the sheets and for standing the side frames. Each side is about 50 lb.</li>
     <li>The 12 ft boards need a longer vehicle or a delivery.</li>
-    <li>The machine’s power draw is still unknown, so do not size a new circuit yet.</li>
+    <li>Plan for a 15 A / 1500 W circuit (marketing lists 1500 W; an ACMER support email says about 690 W) until the draw is measured.</li>
+    <li>Exhaust: the machine has one rear exhaust port (130 × 125 × 70 mm, with a built-in 120 mm fan). Run it with the top sliding doors closed, add an inline duct fan on a short metal duct vented outside, and smoke-test it. Leave the front air inlet passive and open; a prototype owner saw smoke leak when an intake fan pushed air in.</li>
+    <li>Confirm composite decking is not PVC before laser-cutting it.</li>
+    <li>Confirm the enclosure window is rated for 1064 nm before any IR work.</li>
   </ul>
 </section>
 
@@ -400,7 +408,7 @@
     </div>
     <aside id="sidebar-3d">
       <button type="button" id="btn-reset-side">Reset camera</button>
-      <button type="button" id="btn-waste" aria-pressed="false">Show CNC waste board (later)</button>
+      <button type="button" id="btn-waste" aria-pressed="false" hidden>Show CNC waste board (later)</button>
       <details id="piece-sheet" hidden>
         <summary>Where each piece goes</summary>
         <ul id="piece-list"></ul>
@@ -436,6 +444,8 @@
       <h2>Steel egg-crate bed</h2>
       <p class="bed-count">One tooth-blade part and one rib part, repeated throughout. Each panel is 24 identical blades and 7 identical ribs. The bed is two panels, 48 blades and 14 ribs. All blade slots meet ribs at tooth valleys: 180 mm rib pitch is exactly 15 of the 12 mm tooth pitches. Both parts reverse end-for-end or face-for-face; keep teeth up, blade slots down and rib slots up. Blades and ribs are the same 1/8 in steel. Two greys keep the crossings easy to see.</p>
       <p>The two panels sit on the deck, inside the opening, 2400 × 1200 mm together. The work rests on the tooth tips. Vents in the bottom edge, 20 mm tall and 120 mm wide with square corners, let air and debris pass between cells. Two 1.5 mm steel plates sit under the panels. Steel takes diode, infrared, and CNC use. Blades notch up from the bottom, ribs notch down from the top, and they drop together. No bolts and no welds. Confirm the size after the inside opening is measured.</p>
+      <p><strong>Pre-cut sizing check:</strong> the current egg-crate panels and fire plates are 2400 × 1200 mm, smaller than a 4×8 sheet (2440 × 1220 mm) and the 2450 × 1250 mm work area. Measure the real inside frame opening before cutting steel, and size the plates and egg-crate to at least 2440 × 1220 mm (ideally the full work area), with the center plate seam overlapped or covered.</p>
+      <p><strong>One fixed bed:</strong> the steel egg-crate stays in place for the 120W diode, the 4W IR, and the 200W CNC. Low corner origin stops at the work origin, below head clearance, register 4×8 sheets the same way every time. For CNC, hold work with low clamps or screws into short wood strips dropped into grid cells in waste areas only, screw tips below the tooth valleys. Cut blind pockets and dados at least 1 mm shy of the bottom face; no through-profiling on the spindle. Do not lay ¾ in MDF on the teeth unless a Z-clearance measurement confirms room. After every CNC job, and before any laser job, vacuum chips and dust off the fire plates through the cells with a crevice tool.</p>
       <p class="hint-3d" id="bed-hint"></p>
       <h3>Bed files</h3>
       <div class="bed-files">
@@ -475,7 +485,9 @@
   <div class="view3d-wrap" id="lift-view">
     <aside id="sidebar-lift">
       <h2>Machine lift</h2>
-      <p class="bed-count">The steel bed stays on the table. Fourteen actuators raise only the machine.</p>
+      <p class="bed-count"><strong>ON HOLD.</strong> Do not build the 14-actuator lift. As drawn, the under-deck rods hit the solid plywood and the 2×6 rail, and the actuators overhang the deck edge. It costs about $1,255–$1,510, it unbolts the frame during CNC, and raising the machine opens a gap that leaks smoke and Class 4 laser light.</p>
+      <p>First measure the real Z clearance and check the 44 mm cover spec. If stock fits, bolt the machine down with the 6 brackets. If one extra height is needed, use spacer blocks. If two heights are needed, use 4 linked corner screw jacks with vertical guides.</p>
+      <p class="bed-count">Concept below, kept for reference: the steel bed stays on the table, and fourteen actuators would raise only the machine.</p>
       <h3>How the lift works</h3>
       <p>The two fire plates and the two egg-crate panels are fixed on the deck. The ACMER X1 Ultra has no feet and a flat underside. Fourteen small electric actuators, mounted to the table frame from below, push up on flat steel pads under the machine skirting. That raises the whole machine off the bed and gives more room above the grid, including when an MDF board is on it. The plates and the egg-crate do not move.</p>
       <p>Five actuators sit on each long side, corners included, and two more sit on each end. Four steel stops at the corners keep the machine from sliding sideways. Each actuator is a 12 V screw with a 100 mm (4 in) stroke. A limit switch stops it at the bottom and at the top. The screw is self-locking: it holds the load when the power is off. A level sensor reads tilt. An ESP32 controller board, on the shop Wi-Fi, serves the phone screen.</p>
@@ -529,14 +541,16 @@
     <thead><tr><th></th><th>Item</th><th>What we have</th></tr></thead>
     <tbody>
       <tr><td>Confirmed</td><td>Work area</td><td>1250 × 2450 mm (49.2 × 96.5 in), about 80 mm of Z travel</td></tr>
-      <tr><td>Confirmed</td><td>Machine size</td><td>2834 × 1630 × 341 mm (111.6 × 64.2 × 13.4 in). About 550 lb. The 113.5 × 66 in deck carries the whole ring, about 0.95 in in from each end and 0.9 in in from each side.</td></tr>
+      <tr><td>Confirmed</td><td>Machine size</td><td>2840 × 1635 × 341 mm (111.8 × 64.4 × 13.4 in). About 550 lb. The 113.5 × 66 in deck carries the whole ring, about 0.84 in in from each end and 0.81 in in from each side.</td></tr>
       <tr><td>Confirmed</td><td>Feet</td><td>None. Open bottom. The ring sits on the plywood.</td></tr>
       <tr><td>Confirmed</td><td>Cooling</td><td>Separate water-chiller cabinet. Compressor, tank, screen, and E-stop are on that cabinet. It wants 5–40 °C indoors, so heat the garage in winter.</td></tr>
       <tr><td>Confirmed</td><td>CNC spindle</td><td>200 W, 52 mm body</td></tr>
-      <tr><td>Confirmed</td><td>Exhaust</td><td>One port on the rear profile, 130 × 125 × 70 mm. Leave at least 24 in clear behind that end and keep the duct run short.</td></tr>
+      <tr><td>Confirmed</td><td>Exhaust</td><td>One port on the rear profile, 130 × 125 × 70 mm, with a built-in 120 mm fan. Leave at least 24 in clear behind that end. Run with the top sliding doors closed, add an inline duct fan on a short metal duct vented outside, and smoke-test. Leave the front air inlet passive and open; a prototype owner saw smoke leak when an intake fan pushed air in.</td></tr>
+      <tr><td>Check before use</td><td>Materials and IR</td><td>Confirm composite decking is not PVC before laser-cutting it. Confirm the enclosure window is rated for 1064 nm before any IR work.</td></tr>
       <tr><td>Confirmed</td><td>How it ships</td><td>Left and right walls, front and rear ends, an X-axis beam, and a sliding door, joined with M4 and M5 screws. Weigh each piece. Three people per long wall. Never lift the assembled ring.</td></tr>
       <tr><td>Confirmed</td><td>Bed stack</td><td>Two 1.5 mm steel fire plates, each 1200 × 1200 mm, then two egg-crate panels, each 1200 × 1200 mm and 38 mm tall. The stack is about 40 mm. Z travel is about 80 mm. It is not yet known whether focus height is measured from the machine bottom, so a way to raise or lower the machine may be needed. That question is still open with ACMER. See the Bed tab.</td></tr>
-      <tr><td>Unknown, asked of ACMER</td><td>Power and bottom vents</td><td>Not published. Long sides stay open until vents are known.</td></tr>
+      <tr><td>Plan until measured</td><td>Power</td><td>Plan for a 15 A / 1500 W circuit (marketing lists 1500 W; an ACMER support email says about 690 W) until the draw is measured.</td></tr>
+      <tr><td>Unknown, asked of ACMER</td><td>Bottom vents</td><td>Not published. Long sides stay open until vents are known.</td></tr>
     </tbody>
   </table></div>
   <h3>Floor and a twisted board</h3>
@@ -564,8 +578,8 @@
   const DECK_W = 66;
   const WORK_L = 96.5;
   const WORK_W = 49.2;
-  const MACHINE_L = 111.6;
-  const MACHINE_W = 64.2;
+  const MACHINE_L = 111.8;
+  const MACHINE_W = 64.4;
   const MACHINE_H = 13.4;
   const WALL_T = 3.15;
   const END_D = 5.91;
@@ -728,7 +742,7 @@
       ['#8 × 2 in plywood screws', 'About 170–220', 'Plywood to the frame, plus two screws into each leg top'],
       ['Steel fire plate', 'Qty 2', '1200 × 1200 mm, 16 ga'],
       ['Egg-crate steel panel', 'Qty 2', '1200 × 1200 mm, 1/8 in steel, laser cut from the Bed files'],
-      ['¾ in MDF', 'On CNC day', 'Waste board, two pieces about 48 × 48. Buy it on CNC day.']
+      ['Short wood strips and low clamps', 'As needed', 'CNC hold-down on the steel grid, waste areas only. The egg-crate stays in place.']
     ];
     const cards = shop.map(function (r) {
       return '<article class="shop-card"><div><strong>' + esc(r[0]) + '</strong> <span class="qty-badge">' + esc(r[1]) + '</span></div><p>' + esc(r[2]) + '</p></article>';
@@ -827,7 +841,7 @@
           'Sand both plywood seams flush. Lay a 4 ft straightedge along each long wall line. The gap under it stays under 1/32 in.'
         ],
         done: 'Both seams are sanded flush on joist centers, the straightedge gap is under 1/32 in, and the top is flush with the outside of the rails.',
-        details: 'Trim each end piece to the center sheet you actually cut. Sheet width varies a little. This plywood is the structure. You do not cut or burn it. The CNC waste board, later, is a separate MDF layer.',
+        details: 'Trim each end piece to the center sheet you actually cut. Sheet width varies a little. This plywood is the structure. You do not cut or burn it. The steel egg-crate bed stays in place for laser and CNC work.',
         focus: ['top-end'] },
       { day: 2, title: 'Push test for lean',
         goal: 'You know whether the finished top leans.',
@@ -842,19 +856,20 @@
         goal: 'You can see where the ring and the work area land on the plywood.',
         actions: [
           'Mark the work area, ' + WORK_W + ' × ' + WORK_L + ' in, centered. That is 1250 × 2450 mm.',
-          'Mark the machine outline, ' + MACHINE_L + ' × ' + MACHINE_W + ' in, centered. The ring sits fully on the deck, about 0.95 in in from each end and 0.9 in in from each long side.'
+          'Mark the machine outline, ' + MACHINE_L + ' × ' + MACHINE_W + ' in, centered. The ring sits fully on the deck, about 0.84 in in from each end and 0.81 in in from each long side.'
         ],
         done: 'Both rectangles are on the sheet, and the machine outline is inside the plywood.',
-        details: 'The machine is 2834 × 1630 × 341 mm and about 550 lb. Open bottom, no feet.',
+        details: 'The machine is 2840 × 1635 × 341 mm (Manual V1.0 outer size) and about 550 lb. Open bottom, no feet.',
         focus: ['machine-mark', 'work-mark'] },
       { day: 3, title: 'Lay the steel fire plates',
-        goal: 'Two 1.5 mm steel plates are fixed to the open frame.',
+        goal: 'Two 1.5 mm steel plates are fixed to the solid plywood deck.',
         actions: [
-          'Lay two steel fire plates on the open frame, each 1200 × 1200 mm, 16 ga, side by side so they meet at the center.',
-          'Fix each plate to the frame. Keep the fixings below the work surface.'
+          'Before cutting: the current plates and egg-crate are 2400 × 1200 mm, smaller than a 4×8 sheet (2440 × 1220 mm) and the 2450 × 1250 mm work area. Measure the real inside frame opening and size the plates and egg-crate to at least 2440 × 1220 mm, ideally the full work area.',
+          'Lay two steel fire plates on the solid plywood deck, side by side so they meet at the center. Overlap or cover the center plate seam.',
+          'Fix each plate to the plywood deck. Keep the fixings below the work surface.'
         ],
-        done: 'Both plates sit flat on the frame, meet at the center, and are fixed to it.',
-        details: 'Each plate is 1.5 mm, about 16 ga. Together they are 2400 × 1200 mm. The egg-crate goes on next.',
+        done: 'Both plates sit flat on the solid plywood deck, meet at the center with the seam overlapped or covered, and are fixed to it.',
+        details: 'Each plate is 1.5 mm, about 16 ga. The current drawing shows 1200 × 1200 mm plates, 2400 × 1200 mm together; resize before cutting as noted above. The egg-crate goes on next.',
         focus: ['fire-break'] },
       { day: 3, title: 'Set the egg-crate panels',
         goal: 'Two egg-crate panels sit side by side on the plates, and nothing is fastened in the work area.',
@@ -862,10 +877,11 @@
           'Set the two egg-crate panels on the plates, side by side, so they meet at the center.',
           'Each panel is 1200 × 1200 mm, 24 blades and 7 ribs, 38 mm tall. The blades and ribs interlock. There are no fasteners between them.',
           'Fasten the panels through the bottom or with semi-permanent clips. Nothing is fastened in the work area.',
+          'Add low corner origin stops at the work origin, below head clearance, so a 4×8 sheet registers the same way every time.',
           'The stack is about 40 mm: 38 mm of egg-crate on the 1.5 mm plate. Z travel is about 80 mm. It is not yet known whether focus height is measured from the machine bottom, so a way to raise or lower the machine may be needed. That question is still open with ACMER.'
         ],
         done: 'Both panels sit on the plates, meet at the center, and are fastened only from below or with clips. The stack is about 40 mm.',
-        details: 'Vents in the bottom edge of each blade are 20 mm tall and 120 mm wide, with square corners. The panels come off for CNC and for cleaning.',
+        details: 'Vents in the bottom edge of each blade are 20 mm tall and 120 mm wide, with square corners. The steel bed stays in place for the 120W diode, the 4W IR, and the 200W CNC. After every CNC job, and before any laser job, vacuum chips and dust off the fire plates through the cells with a crevice tool.',
         focus: ['egg-crate'] },
       { day: 3, title: 'Assemble the machine in place on the finished deck',
         goal: 'The ring is together, centered on the plywood. You never lift it as one piece.',
@@ -877,16 +893,18 @@
           'Never lift the assembled ring. Build it in place, centered on the outline.'
         ],
         done: 'The ring is screwed together on the deck, centered, and nobody lifted it as one piece. The plates and both egg-crate panels are already on.',
-        details: 'Open bottom, no feet. The ring sits fully on the plywood, about 0.95 in in from each end and 0.9 in in from each long side. The bed stays inside the opening. The stack is about 40 mm.',
+        details: 'Open bottom, no feet. The ring sits fully on the plywood, about 0.84 in in from each end and 0.81 in in from each long side. The bed stays inside the opening. The stack is about 40 mm.',
         focus: ['machine-frame', 'machine-lid', 'machine-gantry', 'machine-head'] },
       { day: 4, title: 'Chiller, exhaust, level and smoke test',
         goal: 'The chiller and the exhaust are in place, the deck is level under the machine, and a short smoke test is done.',
         actions: [
           'Set the water chiller on the floor beside the front-left corner, off the plywood. Keep the vents and the E-stop in reach.',
           'The chiller needs 5–40 °C indoors, so heat the garage in winter.',
-          'Leave at least 24 in clear behind the rear end for the exhaust hose. The port is 130 × 125 × 70 mm on the rear profile. Keep the duct run short.',
+          'Leave at least 24 in clear behind the rear end for the exhaust hose. There is one rear exhaust port, 130 × 125 × 70 mm, with a built-in 120 mm fan. Add an inline duct fan on a short metal duct and vent it outside.',
+          'Run the exhaust with the top sliding doors closed. Leave the front air inlet passive and open; a prototype owner saw smoke leak when an intake fan pushed air in.',
           'Level the deck again with the weight on it, and tighten the leveler nuts.',
-          'Repeat the push test once with the machine on. Then run a short smoke test.'
+          'Repeat the push test once with the machine on. Then run a short smoke test with the doors closed and check for leaks.',
+          'Before laser work, confirm composite decking is not PVC. Before IR work, confirm the enclosure window is rated for 1064 nm.'
         ],
         done: 'The chiller is beside the front-left corner, the rear end has 24 in clear, the deck is level, and the smoke test is done.',
         details: 'Day 4 is hook-up plus buffer. The rest of the day is for re-checking bolts and leaving it for the night. Lumber moves as it dries.',
@@ -912,7 +930,7 @@
     { id: 'end-panel', name: 'End panel', qty: 2, where: 'Inside the end rails, between the corner legs' },
     { id: 'top-center', name: 'Top center', qty: 1, where: '48 × 66, edges on the joists at ±24 in' },
     { id: 'top-end', name: 'Top end', qty: 2, where: '32.75 × 66 at ±40.375, seam on the ±24 joist' },
-    { id: 'fire-break', name: 'Steel fire plate', qty: 2, where: '1200 × 1200 mm, 16 ga, fixed to the open frame, meeting at the center' },
+    { id: 'fire-break', name: 'Steel fire plate', qty: 2, where: '1200 × 1200 mm as drawn (resize to at least 2440 × 1220 mm before cutting), 16 ga, fixed to the solid plywood deck, meeting at the center' },
     { id: 'egg-crate', name: 'Egg-crate steel panel', qty: 2, where: '1200 × 1200 mm, 1/8 in steel, laser cut from the Bed files, side by side on the plates' },
     { id: 'machine-frame', name: 'ACMER X1 Ultra (machine)', qty: 1, where: 'On the plywood, centered. Open ring, no feet, fully on the 113.5 × 66 deck' },
     { id: 'machine-lid', name: 'Sliding doors', qty: 2, where: 'Dark-grey ribbed panels in the top, parted at the center seam' },
@@ -1389,8 +1407,8 @@
     const innerX = halfL - END_D;
     const bodyCY = y0 + bodyH / 2;
     const capCY = y1 - capH / 2;
-    const deckNote = 'About 550 lb. Open bottom, no feet. The ring sits fully on the 113.5 × 66 in deck, about 0.95 in in from each end and 0.9 in in from each long side. Wall thickness and end depth are estimated.';
-    const frameSpec = MACHINE_L + ' × ' + MACHINE_W + ' × ' + MACHINE_H + ' in (2834 × 1630 × 341 mm)';
+    const deckNote = 'About 550 lb. Open bottom, no feet. The ring sits fully on the 113.5 × 66 in deck, about 0.84 in in from each end and 0.81 in in from each long side. Wall thickness and end depth are estimated.';
+    const frameSpec = MACHINE_L + ' × ' + MACHINE_W + ' × ' + MACHINE_H + ' in (2840 × 1635 × 341 mm)';
 
     function addM(partId, geo, x, y, z, material, info, rot) {
       const mesh = new THREE.Mesh(geo, material.clone());
@@ -1752,20 +1770,20 @@
       notes: '1250 × 2450 mm, centered.'
     });
     addLine('machine-mark', MACHINE_L, MACHINE_W, TOP_H + 0.08, 0xffb25a, {
-      step: 8, label: 'Machine outline', spec: MACHINE_L + ' × ' + MACHINE_W + ' in (2834 × 1630 mm)', qty: '1',
-      notes: 'Centered on the deck. About 0.95 in in from each end and 0.9 in in from each long side. The ring sits fully on the plywood.'
+      step: 8, label: 'Machine outline', spec: MACHINE_L + ' × ' + MACHINE_W + ' in (2840 × 1635 mm)', qty: '1',
+      notes: 'Centered on the deck. About 0.84 in in from each end and 0.81 in in from each long side. The ring sits fully on the plywood.'
     });
     const plateL = 1200 / 25.4;
     [-1, 1].forEach(function (sign) {
       addBox('fire-break', [plateL, FIRE_T, plateL], [sign * plateL / 2, TOP_H + FIRE_T / 2, 0], fireMat, {
         step: 9, label: 'Steel fire plate', spec: '1200 × 1200 mm, 16 ga', qty: '2',
-        notes: '1.5 mm steel, fixed to the open frame. Two plates meet at the center. Fixings stay below the work surface.'
+        notes: '1.5 mm steel, fixed to the solid plywood deck. Two plates meet at the center; overlap or cover the seam. Fixings stay below the work surface.'
       });
     });
     [-24, 24].forEach(function (x) {
       addBox('waste', [48, MDF_T, 48], [x, TOP_H + MDF_T / 2, 0], mdf, {
         step: 99, later: true, label: 'CNC waste board', spec: '¾ in MDF, about 48 × 48', qty: '2',
-        notes: 'LATER. Buy it on CNC day. Screws go along the joist lines. The panels and the plates come off first.'
+        notes: 'Not used. The steel egg-crate stays in place for CNC; do not lay ¾ in MDF on the teeth unless a Z-clearance measurement confirms room.'
       });
     });
     buildMachine();
