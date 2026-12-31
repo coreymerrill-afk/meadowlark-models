@@ -1,10 +1,10 @@
-# v2.1 priced BOM (estimates, no purchases)
+# v2.2 priced BOM (estimates, no purchases)
 
 Estimates in USD, 2026-12-31, before tax and delivery. Home Depot and Lowe's pages returned 403 to the box earlier, so prices are estimates. Reused from v1 where valid.
 
 | Item | Qty | Unit est. | Line est. | Link / note |
 |---|---:|---:|---:|---|
-| 1/2 in exterior plywood, 4x8 | 5 | $38 | $190 | HD / Lowe's, estimate |
+| 1/2 in exterior plywood, 4x8 | 7 | $38 | $266 | HD / Lowe's, estimate |
 | 3/4 in exterior plywood, 4x8 | 3 | $48 | $144 | HD 23/32 sheathing was $45.92 in project records; estimate $48 |
 | Polyaspartic kit, 2 gal | 1 | $200 | $200 | [ArmorPoxy 2 gal, Home Depot](https://www.homedepot.com/p/ARMORPOXY-2-Gallon-Clear-Gloss-Polyaspartic-Coating-2-Part-Epoxy-Khaki-Tan-Gloss-Interior-Concrete-Basement-and-Garage-Floor-Paint-160020/327374471) |
 | Epoxy sealer / primer | 1 | $70 | $70 | estimate |
@@ -22,8 +22,10 @@ Estimates in USD, 2026-12-31, before tax and delivery. Home Depot and Lowe's pag
 | Threaded inserts + bolts | 18 | $1.20 | $21.60 | estimate |
 | Moving blankets / foam | 2 | $15 | $30 | estimate |
 
-**Estimated total, exterior ply default: about $1,172.80.** v2 was about $1,289. Tighter nesting saves $134 in plywood; the revised seam hardware adds $18.
+**Estimated total, exterior ply default: about $1,248.80.** v2.1 was about $1,172.80. Correcting the arc ribs to 50 mm wide strips and adding radial ribs and closer arc ribs adds two 1/2 in sheets, **+$76**.
 
-**Marine upgrade:** marine ply about $120 (1/2 in) and $160 (3/4 in) per sheet, so 5 x $120 + 3 x $160 = $1,080 instead of $334. **Delta about +$746.**
+**Marine upgrade:** marine ply about $120 (1/2 in) and $160 (3/4 in) per sheet, so 7 x $120 + 3 x $160 = $1,320 instead of $410. **Delta about +$910.**
 
 Test panel materials are separate, see TEST-PANEL.md.
+
+**Weight:** plywood per section, including its rim piece and shot-insert piece, is about **13.2 kg (29 lb)**, up from about 10.2 kg (22.5 lb) on the same basis. With hardware and coating, estimate about **33 lb** per section. Still a one-person carry. Total plywood is about 89 kg.
