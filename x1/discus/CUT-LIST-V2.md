@@ -1,6 +1,6 @@
-# v2 cut list and nesting
+# v2.1 cut list and nesting
 
-82 parts on 11 sheets: sheets 1-6 are 1/2 in (12 mm) exterior ply, sheets 7-11 are 3/4 in (18 mm) exterior ply. Checked with shapely: all parts inside the sheet with a 12 mm margin and at least 6 mm apart. See `v2-nest-check.txt`.
+82 parts on 8 sheets: sheets 1-5 are 1/2 in (12 mm) exterior ply, sheets 6-8 are 3/4 in (18 mm) exterior ply. Checked with shapely: all parts inside the sheet with a 12 mm margin and at least 6 mm apart. See `v2-nest-check.txt`.
 
 | Part | Qty | Description |
 |---|---:|---|
@@ -14,6 +14,6 @@
 | T1 .. T6 | 6 | toeboard layers, 18 mm |
 | L1 .. L4 | 4 | white line boards |
 
-DXFs: `dxf/v2-nest-sheet-1.dxf` .. `dxf/v2-nest-sheet-11.dxf`.
+DXFs: `dxf-v2/v2-nest-sheet-1.dxf` .. `dxf-v2/v2-nest-sheet-8.dxf`.
 
-Note: the check file lists 11 sheets. Four edge ribs sit on a 3/4 in sheet.
+The inner deck sectors are interleaved. Curved parts are stacked closer than their bounding boxes. All 12 mm parts are on 12 mm sheets.

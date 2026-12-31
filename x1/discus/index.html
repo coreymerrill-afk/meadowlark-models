@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Portable discus / shot put ring v2 - X1</title>
+<title>Portable discus / shot put ring v2.1 - X1</title>
 <style>
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d1d1f;background:#fafafa;line-height:1.5}
 header{background:#1f3b2d;color:#fff;padding:18px 16px}
@@ -16,17 +16,17 @@ button.on{background:#1f3b2d;color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .defaults{background:#eaf4ff;border-left:5px solid #2b6ca3;padding:10px 14px;border-radius:8px}
 </style></head><body>
-<header><h1>Portable discus ring that converts to shot put - v2</h1>
+<header><h1>Portable discus ring that converts to shot put - v2.1</h1>
 <div>Six 60-degree sections, lighter and cheaper than v1, fits an 8 ft truck bed. Designed to NFHS rules. Nothing purchased.</div></header>
 <main>
 <section class="defaults"><h2>Defaults for Corey (change in the morning)</h2>
 <ul>
-<li><b>Plywood:</b> exterior-grade ply. Marine ply is the upgrade, about +$1,050 estimated.</li>
+<li><b>Plywood:</b> exterior-grade ply. Marine ply is the upgrade, about +$746 estimated.</li>
 <li><b>Use:</b> practice. Check with officials before sanctioned meets.</li>
 <li><b>Toeboard:</b> NFHS size (4 ft along the inside surface).</li>
 <li><b>Transport:</b> six sections stacked in the truck bed, coated faces padded with a moving blanket or foam between them.</li>
 </ul>
-<p>Jump to: <a href="#calendar">build calendar</a> · <a href="#test">test panel</a> · <a href="#design">design</a> · <a href="#bom">BOM</a> · <a href="v1/index.html">v1 page</a></p>
+<p><a href="#seams">Seams</a> · <a href="#deflection">Deflection</a> · <a href="#bom">Updated BOM</a> · <a href="#setup21">Setup sequence</a></p><p>Jump to: <a href="#calendar">build calendar</a> · <a href="#test">test panel</a> · <a href="#design">design</a> · <a href="#bom">BOM</a> · <a href="v1/index.html">v1 page</a></p>
 </section>
 <section><h2>Model</h2>
 <div><button id="bOpen" class="on">Open</button><button id="bStack">Stacked</button> <button id="bDiscus" class="on">Discus</button><button id="bShot">Shot put</button></div>
@@ -38,6 +38,79 @@ button.on{background:#1f3b2d;color:#fff}
 </svg>
 </div>
 <p>Stacked view: the six sections piled in the truck bed, 53.9 x 46.7 in footprint.</p>
+</section>
+<section id="setup21"><h2>Setup sequence - estimated 39 minutes</h2>
+<div><button id="sPrev">Previous</button><button id="sPlay" class="on">Play</button><button id="sNext">Next</button></div>
+<p id="sText" style="font-size:1.15rem;font-weight:600"></p>
+<div style="display:flex;justify-content:center"><svg id="sSvg" viewBox="-1900 -1650 3800 3300" width="100%" style="max-width:680px;background:#eef5ea;border-radius:12px" aria-label="Step-by-step setup of the six-section ring"></svg></div>
+<details><summary>Full setup time table, including the three-piece option</summary><h1>One-person setup time - estimate</h1>
+<p>Estimates for one person working a short walk from the truck, on reasonably level grass. Time the first real setup and adjust.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th style="text-align: right;">v2: six sections (min)</th>
+<th style="text-align: right;">Three 120-degree sections (min)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prepare the spot and lay out foot pads</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Carry sections from the truck</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>Place the sections</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Pin and lock the seams</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Level the feet</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Drive the stakes</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Fingertip flush check</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Drop in and bolt the shot insert</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Bolt on the toeboard</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>39</strong></td>
+<td style="text-align: right;"><strong>34</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>v2 discus only: <strong>30 min</strong>. The shot insert and toeboard add 9 min.</li>
+<li>v2 carrying: 6 sections × 1 min. Pinning and locking: 6 seams × 1 min. Leveling: 12 feet, 30 s each.</li>
+<li>The three-piece column assumes <strong>two people carry</strong> the 44 lb sections. It saves only 5 min.</li>
+</ul></details>
 </section>
 <section><h2>Drawings</h2><div class="grid">
 <figure><img src="v2-plan-view.png" alt="Plan view"><figcaption>Plan view</figcaption></figure>
@@ -61,7 +134,7 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <td>Plywood</td>
 <td><strong>Exterior-grade ply</strong> (1/2 in deck and ribs, 3/4 in rim, insert and toeboard)</td>
-<td>Marine ply upgrade, about <strong>+$700 to $1,000</strong> (estimate)</td>
+<td>Marine ply upgrade, about <strong>+$746</strong> (estimate)</td>
 </tr>
 <tr>
 <td>Use</td>
@@ -93,7 +166,7 @@ button.on{background:#1f3b2d;color:#fff}
 <li><strong>Rim and recess:</strong> 3/4 in (18 mm) rim on top of the deck gives the 18 mm recess. NFHS max 19 mm; WA 14 to 26 mm. Same rules as v1, see <code>../v1/CONCEPT.md</code>.</li>
 <li><strong>Shot insert:</strong> 6 pieces of 3/4 in ply, one per section, split on the section joints (v1 had 8). Bolted down with countersunk bolts.</li>
 <li><strong>Toeboard:</strong> 6 layers of 3/4 in ply, NFHS size, bolted on for shot only.</li>
-<li><strong>Joints:</strong> each joint has 1 steel dowel (8 mm) for alignment and 2 draw latches underneath. No hinges. Push together, close latches. 6 joints, 12 latches, 6 dowels.</li>
+<li><strong>Joints:</strong> v2.1 uses under-deck aluminium splice ledges, vertical dowel pairs and cam bolts. No hinges. See SEAMS.md.</li>
 <li><strong>Finish:</strong> same polyaspartic + grit system as v1, every face and edge sealed. See TEST-PANEL.md.</li>
 <li><strong>Grass:</strong> leveling feet (2 per section, 12 total) on pads, 6 stake holes, drain holes, as v1.</li>
 </ul>
@@ -136,12 +209,12 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <td>Sheets</td>
 <td>7 marine 3/4 in</td>
-<td><strong>11 exterior</strong> (6 of 1/2 in, 5 of 3/4 in) in the checked layout</td>
+<td><strong>8 exterior</strong> (5 of 1/2 in, 3 of 3/4 in), v2.1 layout</td>
 </tr>
 <tr>
 <td>Cost estimate</td>
 <td>about $1,922</td>
-<td>about <strong>$1,289</strong> exterior (see BOM-V2.md)</td>
+<td>about <strong>$1,173</strong> exterior (see BOM-V2.md)</td>
 </tr>
 <tr>
 <td>Transport size</td>
@@ -151,19 +224,224 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <td>Joints</td>
 <td>piano hinge, dowels, latches</td>
-<td>dowels + draw latches, no hinge</td>
+<td>dowels + splice ledges + cam bolts, no hinge</td>
 </tr>
 </tbody>
 </table>
 <p>Weights assume exterior ply at about 540 kg/m3 and are estimates within about 15%.</p>
 <h2>Open items</h2>
 <ul>
-<li>Sheet count is 11, more than v1's 7, because the layout is a simple fixed layout and the 18 mm sheets are only partly filled. A tighter layout could likely save 1 to 3 sheets.</li>
-<li>Part count is 82, about the same as v1.</li>
-<li>Four edge ribs are placed on 3/4 in sheets, so those ribs are 18 mm thick instead of 12 mm. Fine structurally, slightly heavier.</li>
-<li>Deflection is calculated, not tested. Check it on the first section.</li>
+<li>The A1-A5 arc rib DXFs are flat 12 mm wide strips. See DEFLECTION.md before cutting: those supports need to be made 50 mm deep, or the first section tested as cut.</li>
+<li>Deflection is calculated, not tested. The dynamic estimate is 1.33 mm between ribs. Check the first section.</li>
 </ul></section>
-<section id="bom"><h1>v2 priced BOM (estimates, no purchases)</h1>
+<section id="seams"><h1>Seams and the three-piece comparison - v2.1</h1>
+<p><strong>Default remains v2: six 60-degree sections.</strong> Each is about 22 lb and one person can carry it.</p>
+<h2>How each seam stays flush and locked</h2>
+<p>v2.1 changes the connection so each section <strong>drops straight down</strong> onto its neighbour. The old horizontal dowels made the last section of the circle hard to slide in from two sides.</p>
+<ol>
+<li><strong>Splice ledge under the seam.</strong> Each seam has three aluminium flat-bar splice plates, 3 mm thick × 60 mm wide × 160 mm long, at radii 440, 660 and 1100 mm. Cut matching shallow notches in the top edges of the two edge ribs so the plates sit tight against the underside of both decks. Fix each plate permanently under one section with two screws; the other 80 mm projects under the next section. The neighbouring section rests on this ledge, which keeps the two edges at the same height.</li>
+<li><strong>Dowel pairs.</strong> The inner and outer splice plates (440 and 1100 mm) each carry a <strong>pair of vertical 8 mm steel dowels</strong>, 30 mm apart. Two pairs per seam stop the sections sliding along the seam and rotating. Pins project 6 mm into 8 mm deep blind holes in the underside of the neighbouring 12 mm deck. Chamfer the pin ends.</li>
+<li><strong>Locking.</strong> Two under-deck cam bolts per seam, one at each dowel plate, pass up through the splice plate into threaded inserts in the neighbouring deck. Turn them a quarter turn from underneath. While fitting a section, leave its outer end raised slightly, reach under and lock the cams before lowering and leveling.</li>
+<li><strong>Seam inside each section.</strong> The inner and outer deck pieces of each section are permanently glued to the P1-P6 plywood splice plates before coating.</li>
+</ol>
+<p>Totals for six seams: 18 splice plates, 12 dowel pairs (24 pins), 12 cam bolts. These replace the 12 draw latches in v2. Assembly order: Q1, Q2, Q3, Q4, Q5, Q6. For the five seams between successive sections, the earlier section carries the projecting ledges. For the closing seam between Q6 and Q1, <strong>Q1 carries the ledges</strong>, projecting toward Q6. Q6 then drops straight down onto ledges on both sides.</p>
+<p><img alt="Seam detail" src="v21-seam-detail.png" /></p>
+<h2>Tolerance</h2>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Step across any seam, before and under load</td>
+<td><strong>0.5 mm maximum</strong></td>
+</tr>
+<tr>
+<td>Gap between sections</td>
+<td><strong>1 mm maximum</strong></td>
+</tr>
+<tr>
+<td>Screws, pins and cam bolts</td>
+<td>Below the top surface; nothing protrudes into the throwing surface</td>
+</tr>
+</tbody>
+</table>
+<p>Build and coat on a flat surface. After coating, lay all six sections together in the shop and measure each seam with a straightedge and feeler gauge.</p>
+<h2>Seal the cut edges</h2>
+<ul>
+<li>Remove laser char with 120-grit sandpaper and lightly break the sharp corners.</li>
+<li>Apply two coats of epoxy sealer to <strong>every cut edge</strong>, including the six radial seams, the curved seam inside each section, dowel holes, drain holes and the underside edges.</li>
+<li>Let the sealer cure before the polyaspartic coats. Don't leave a thick bead on the mating edges, because the sections then won't close.</li>
+<li>Reseal any edge that is scuffed or sanded later.</li>
+</ul>
+<h2>Fingertip flush check during setup</h2>
+<p>After leveling and before adding the shot insert, kneel and run a flat fingertip across each seam at the centre, middle and rim, in both directions. If a fingertip catches, check with a 0.5 mm feeler gauge. Brush out grit, adjust the leveling feet beside the seam, and retighten the cam bolts. Don't use the ring until every seam is within tolerance.</p>
+<h2>Trip-hazard tradeoff</h2>
+<p>Six sections put <strong>six radial seams</strong> across the throwing surface, plus six curved seams between the inner and outer deck pieces. Flat seams help, but grit, wet ground or a loose bolt can still create a small lip. The larger trip hazard is the <strong>outside edge of the portable platform</strong>: the deck is about 62 mm above the bottom of the ribs, plus the leveling feet, and the rim adds 18 mm. Fewer seams reduce the chance of a lip inside the ring, but no split removes the raised outer edge. Mark the platform with flags or cones for practice, and have athletes enter and leave from the back half.</p>
+<h2>Comparison: three 120-degree sections</h2>
+<p>A 120-degree section would be twice the size, about <strong>44 lb</strong>, a two-person carry, with <strong>3 seams</strong> instead of 6.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>60-degree section (v2 default)</th>
+<th>120-degree section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sections / radial seams</td>
+<td>6 / 6</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>Approximate weight per section</td>
+<td>22 lb, one person</td>
+<td>44 lb, two people</td>
+</tr>
+<tr>
+<td>Outer radius</td>
+<td>1370 mm (53.94 in)</td>
+<td>1370 mm (53.94 in)</td>
+</tr>
+<tr>
+<td>Outer chord</td>
+<td>1370 mm (53.94 in)</td>
+<td>2373 mm (93.42 in)</td>
+</tr>
+<tr>
+<td>Smallest flat width</td>
+<td>1370 mm (53.94 in)</td>
+<td>1370 mm (53.94 in)</td>
+</tr>
+<tr>
+<td>Flat footprint</td>
+<td>1370 × 1186 mm (53.94 × 46.71 in)</td>
+<td>2176 × 1370 mm (85.67 × 53.94 in)</td>
+</tr>
+<tr>
+<td>Stacked flat in 96 × 50 in bed</td>
+<td><strong>Yes</strong></td>
+<td><strong>No.</strong> 53.94 in is 3.94 in wider than 50 in</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Could a 120-degree section go in at an angle?</strong> Not by turning it flat within the bed floor: every flat orientation needs at least 53.94 in across the bed. It can be <strong>tilted up</strong> onto an edge. Assuming 80 mm thickness per section and 6 mm pads between stacked pieces:</p>
+<table>
+<thead>
+<tr>
+<th>Tilt from flat</th>
+<th>One section: width × height</th>
+<th>Three parallel sections: width × height</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0° flat</td>
+<td>53.9 × 3.1 in</td>
+<td>53.9 × 9.9 in</td>
+</tr>
+<tr>
+<td>30°</td>
+<td>48.3 × 29.7 in</td>
+<td>51.7 × 35.6 in</td>
+</tr>
+<tr>
+<td>35°</td>
+<td>46.0 × 33.5 in</td>
+<td>49.9 × 39.1 in</td>
+</tr>
+<tr>
+<td>40°</td>
+<td>43.3 × 37.1 in</td>
+<td>47.7 × 42.3 in</td>
+</tr>
+<tr>
+<td>90° on edge</td>
+<td>3.1 × 53.9 in</td>
+<td>9.9 × 53.9 in</td>
+</tr>
+</tbody>
+</table>
+<p>Three tilted sections fit between the wheel wells at about <strong>40°</strong>, standing roughly <strong>42 in</strong> high. That is well above a normal pickup bed side, so they need a rack or strong straps and can rock in transit. The long side is about 85.7 in in this orientation, inside the 96 in bed length.</p>
+<p><strong>Verdict:</strong> keep the six-section v2. The three-piece option saves a few minutes of setup and halves the number of removable seams, but it needs two people to carry it and only fits the truck when tilted. It does not clearly win.</p><p><a href="SEAMS.md">Open seams file</a></p></section><section id="deflection"><h1>Deck deflection - v2.1</h1>
+<h2>Inputs</h2>
+<ul>
+<li>Deck: 12 mm (1/2 in) exterior plywood, as cut.</li>
+<li>Arc ribs: centred at radii 330, 550, 770, 990 and 1210 mm, so <strong>220 mm centre to centre</strong>. Edge ribs run along both radial edges.</li>
+<li>Plywood modulus: <strong>E = 6,000 MPa (6 GPa), a conservative assumed value</strong>. The USDA <a href="https://research.fs.usda.gov/treesearch/62200">Wood Handbook</a> is the general reference for wood properties; clear dry Douglas fir is much stiffer along the grain (about 13 GPa). Exterior plywood has cross-plies, knots and possible moisture, so a lower value is used. Poisson ratio 0.30.</li>
+<li>Load: <strong>1.5 kN point load</strong> at mid-span between ribs. Dynamic factor <strong>1.5</strong>, giving <strong>2.25 kN</strong>.</li>
+<li>The ribs are assumed to hold the deck without moving for the local deck calculation. Gluing between deck and ribs gives some extra stiffness; it is ignored here.</li>
+</ul>
+<h2>Calculation</h2>
+<p>Plate rigidity:</p>
+<p><strong>D = E t³ / [12 (1 − ν²)] = 6,000 × 12³ / [12 × (1 − 0.30²)] = 949,450 N·mm per mm.</strong></p>
+<p>Simply supported square plate, central point load (standard approximation):</p>
+<p><strong>δ = 0.0116 × P × a² / D.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th style="text-align: right;">Load</th>
+<th style="text-align: right;">Prediction at 220 mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Static plate</td>
+<td style="text-align: right;">1,500 N</td>
+<td style="text-align: right;">0.89 mm</td>
+</tr>
+<tr>
+<td><strong>Dynamic plate, factor 1.5</strong></td>
+<td style="text-align: right;"><strong>2,250 N</strong></td>
+<td style="text-align: right;"><strong>1.33 mm</strong></td>
+</tr>
+<tr>
+<td>150 kg person, standing still</td>
+<td style="text-align: right;">1,472 N</td>
+<td style="text-align: right;">0.87 mm</td>
+</tr>
+<tr>
+<td>Conservative one-way strip, 220 mm wide, static</td>
+<td style="text-align: right;">1,500 N</td>
+<td style="text-align: right;">1.75 mm</td>
+</tr>
+<tr>
+<td>Conservative one-way strip, dynamic</td>
+<td style="text-align: right;">2,250 N</td>
+<td style="text-align: right;">2.63 mm</td>
+</tr>
+</tbody>
+</table>
+<p>One-way check: <strong>δ = P L³ / (48 E I)</strong>, with <strong>I = b t³ / 12 = 220 × 12³ / 12 = 31,680 mm⁴</strong>.</p>
+<h2>Result</h2>
+<p>Under a static 1.5 kN load, the 220 mm plate model predicts <strong>0.89 mm</strong>, just under 1 mm. With the 1.5 dynamic factor it predicts <strong>1.33 mm</strong>, which is <strong>over 1 mm</strong>. The design therefore has little margin. To bring the dynamic plate result to 1 mm, reduce the rib spacing to about <strong>190 mm</strong> (220 × √(1 / 1.33)).</p>
+<p><strong>Important check of the current cut files:</strong> the A1-A5 arc ribs in the DXFs are flat curved strips only 12 mm wide, cut from 12 mm plywood. Laid flat, they are only 12 mm deep. The calculation above assumes they fully support the deck. Before cutting the full set, make these supports 50 mm deep, for example by cutting straight on-edge cross ribs of 12 × 50 mm, or test the first section as cut. Only the two radial edge ribs (E1, E2) are drawn as 50 mm deep on-edge strips. This correction is <strong>not yet included</strong> in the v2.1 nesting.</p>
+<p>The centre region from the apex to the first arc rib is 330 mm long, although it narrows between the two edge ribs. Include that spot in the test.</p>
+<h2>First-section test</h2>
+<p>Do this on Q1 after its glue has cured, before cutting or assembling the rest if possible.</p>
+<ol>
+<li>Set Q1 on all its leveling feet on a flat, hard floor. Put a straightedge across the section and mark the midpoint between each pair of arc ribs, the centre region, and the curved seam between the inner and outer deck pieces.</li>
+<li>Find the worst spot: it is expected to be midway between two arc ribs, near the middle of the section. Put a dial indicator under or beside that spot, referenced to the floor or to a straightedge spanning the ribs. If using a straightedge, measure the gap with feeler gauges.</li>
+<li>Zero the gauge with no load.</li>
+<li>Have a person of about <strong>150 kg</strong>, or a person plus a weighted pack totaling 150 kg, stand on one foot at the marked spot for 30 seconds. Use a helper to steady them. Don't have anyone stand there if it feels unsafe; use stacked sandbags on a 150 × 150 mm pad instead and note the difference.</li>
+<li>Read the deflection while loaded. Remove the load and check that the deck returns to zero.</li>
+<li>Repeat at three other spots, including near the centre and directly on the curved deck seam.</li>
+<li>Step over each seam while listening for creaks.</li>
+</ol>
+<h3>Pass criteria</h3>
+<ul>
+<li><strong>≤ 1 mm</strong> local deflection under the 150 kg static load at the worst spot.</li>
+<li>Returns to within <strong>0.2 mm</strong> of zero after unloading.</li>
+<li><strong>No audible creak or crack.</strong></li>
+<li><strong>No seam step over 0.5 mm</strong>, and no new gap over 1 mm.</li>
+<li>No visible splitting, glue separation or loosening of ribs.</li>
+</ul>
+<p>If any item fails, add ribs or change to thicker plywood, then repeat the test before making the other five sections. Since the calculated dynamic deflection is above 1 mm, plan to add intermediate ribs if the first test is close to the limit.</p><p><a href="DEFLECTION.md">Open deflection file</a></p></section><section id="bom"><h1>v2.1 priced BOM (estimates, no purchases)</h1>
 <p>Estimates in USD, 2026-12-31, before tax and delivery. Home Depot and Lowe's pages returned 403 to the box earlier, so prices are estimates. Reused from v1 where valid.</p>
 <table>
 <thead>
@@ -178,16 +456,16 @@ button.on{background:#1f3b2d;color:#fff}
 <tbody>
 <tr>
 <td>1/2 in exterior plywood, 4x8</td>
-<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
 <td style="text-align: right;">$38</td>
-<td style="text-align: right;">$228</td>
+<td style="text-align: right;">$190</td>
 <td>HD / Lowe's, estimate</td>
 </tr>
 <tr>
 <td>3/4 in exterior plywood, 4x8</td>
-<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">$48</td>
-<td style="text-align: right;">$240</td>
+<td style="text-align: right;">$144</td>
 <td>HD 23/32 sheathing was $45.92 in project records; estimate $48</td>
 </tr>
 <tr>
@@ -219,17 +497,24 @@ button.on{background:#1f3b2d;color:#fff}
 <td>estimate</td>
 </tr>
 <tr>
-<td>Stainless draw latches</td>
+<td>Under-deck cam bolts + threaded inserts</td>
 <td style="text-align: right;">12</td>
-<td style="text-align: right;">$9</td>
-<td style="text-align: right;">$108</td>
+<td style="text-align: right;">$5</td>
+<td style="text-align: right;">$60</td>
+<td>estimate; replaces v2 draw latches</td>
+</tr>
+<tr>
+<td>Aluminium splice plates, 3 x 60 x 160 mm</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">$3</td>
+<td style="text-align: right;">$54</td>
 <td>estimate</td>
 </tr>
 <tr>
-<td>8 mm steel dowel pins</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">$2</td>
-<td style="text-align: right;">$12</td>
+<td>8 mm steel dowel pins (2 pairs per seam)</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">$1</td>
+<td style="text-align: right;">$24</td>
 <td>estimate</td>
 </tr>
 <tr>
@@ -290,11 +575,11 @@ button.on{background:#1f3b2d;color:#fff}
 </tr>
 </tbody>
 </table>
-<p><strong>Estimated total, exterior ply default: about $1,289.</strong></p>
-<p><strong>Marine upgrade:</strong> marine ply about $120 (1/2 in) and $160 (3/4 in) per sheet, so 6 x $120 + 5 x $160 = $1,520 instead of $468. <strong>Delta about +$1,050.</strong> Earlier range for 3/4 marine was $137 to $306 per sheet (<a href="https://www.thepricer.org/marine-grade-plywood-cost/">thepricer.org</a>).</p>
-<p>Test panel materials are separate, see TEST-PANEL.md.</p></section>
-<section id="cut"><h1>v2 cut list and nesting</h1>
-<p>82 parts on 11 sheets: sheets 1-6 are 1/2 in (12 mm) exterior ply, sheets 7-11 are 3/4 in (18 mm) exterior ply. Checked with shapely: all parts inside the sheet with a 12 mm margin and at least 6 mm apart. See <code>v2-nest-check.txt</code>.</p>
+<p><strong>Estimated total, exterior ply default: about $1,172.80.</strong> v2 was about $1,289. Tighter nesting saves $134 in plywood; the revised seam hardware adds $18.</p>
+<p><strong>Marine upgrade:</strong> marine ply about $120 (1/2 in) and $160 (3/4 in) per sheet, so 5 x $120 + 3 x $160 = $1,080 instead of $334. <strong>Delta about +$746.</strong></p>
+<p>Test panel materials are separate, see TEST-PANEL.md.</p><p><a href="BOM-V2.md">Open BOM file</a></p></section>
+<section id="cut"><h1>v2.1 cut list and nesting</h1>
+<p>82 parts on 8 sheets: sheets 1-5 are 1/2 in (12 mm) exterior ply, sheets 6-8 are 3/4 in (18 mm) exterior ply. Checked with shapely: all parts inside the sheet with a 12 mm margin and at least 6 mm apart. See <code>v2-nest-check.txt</code>.</p>
 <table>
 <thead>
 <tr>
@@ -351,9 +636,8 @@ button.on{background:#1f3b2d;color:#fff}
 </tr>
 </tbody>
 </table>
-<p>DXFs: <code>dxf/v2-nest-sheet-1.dxf</code> .. <code>dxf/v2-nest-sheet-11.dxf</code>.</p>
-<p>Note: the check file lists 11 sheets. Four edge ribs sit on a 3/4 in sheet.</p><p>DXF: <a href="dxf-v2/v2-nest-sheet-1.dxf">sheet 1</a> <a href="dxf-v2/v2-nest-sheet-2.dxf">sheet 2</a> <a href="dxf-v2/v2-nest-sheet-3.dxf">sheet 3</a> <a href="dxf-v2/v2-nest-sheet-4.dxf">sheet 4</a> <a href="dxf-v2/v2-nest-sheet-5.dxf">sheet 5</a> <a href="dxf-v2/v2-nest-sheet-6.dxf">sheet 6</a> <a href="dxf-v2/v2-nest-sheet-7.dxf">sheet 7</a> <a href="dxf-v2/v2-nest-sheet-8.dxf">sheet 8</a> <a href="dxf-v2/v2-nest-sheet-9.dxf">sheet 9</a> <a href="dxf-v2/v2-nest-sheet-10.dxf">sheet 10</a> <a href="dxf-v2/v2-nest-sheet-11.dxf">sheet 11</a></p>
-<div class="grid"><img src="v2-nest-sheet-1.png" alt="Nest sheet 1"><img src="v2-nest-sheet-2.png" alt="Nest sheet 2"><img src="v2-nest-sheet-3.png" alt="Nest sheet 3"><img src="v2-nest-sheet-4.png" alt="Nest sheet 4"><img src="v2-nest-sheet-5.png" alt="Nest sheet 5"><img src="v2-nest-sheet-6.png" alt="Nest sheet 6"><img src="v2-nest-sheet-7.png" alt="Nest sheet 7"><img src="v2-nest-sheet-8.png" alt="Nest sheet 8"><img src="v2-nest-sheet-9.png" alt="Nest sheet 9"><img src="v2-nest-sheet-10.png" alt="Nest sheet 10"><img src="v2-nest-sheet-11.png" alt="Nest sheet 11"></div></section>
+<p>DXFs: <code>dxf-v2/v2-nest-sheet-1.dxf</code> .. <code>dxf-v2/v2-nest-sheet-8.dxf</code>.</p>
+<p>The inner deck sectors are interleaved. Curved parts are stacked closer than their bounding boxes. All 12 mm parts are on 12 mm sheets.</p><p>DXF: <a href="dxf-v2/v2-nest-sheet-1.dxf">sheet 1</a> <a href="dxf-v2/v2-nest-sheet-2.dxf">sheet 2</a> <a href="dxf-v2/v2-nest-sheet-3.dxf">sheet 3</a> <a href="dxf-v2/v2-nest-sheet-4.dxf">sheet 4</a> <a href="dxf-v2/v2-nest-sheet-5.dxf">sheet 5</a> <a href="dxf-v2/v2-nest-sheet-6.dxf">sheet 6</a> <a href="dxf-v2/v2-nest-sheet-7.dxf">sheet 7</a> <a href="dxf-v2/v2-nest-sheet-8.dxf">sheet 8</a></p><div class="grid"><img src="v2-nest-sheet-1.png" alt="Nest sheet 1"><img src="v2-nest-sheet-2.png" alt="Nest sheet 2"><img src="v2-nest-sheet-3.png" alt="Nest sheet 3"><img src="v2-nest-sheet-4.png" alt="Nest sheet 4"><img src="v2-nest-sheet-5.png" alt="Nest sheet 5"><img src="v2-nest-sheet-6.png" alt="Nest sheet 6"><img src="v2-nest-sheet-7.png" alt="Nest sheet 7"><img src="v2-nest-sheet-8.png" alt="Nest sheet 8"></div></section>
 <section id="calendar"><h1>Build calendar: v2 ring, build-ready by mid-February 2027</h1>
 <p>Assumes evening and weekend shop time. Nothing is bought yet.</p>
 <table>
@@ -551,5 +835,62 @@ function upd(){
 B('bOpen').onclick=()=>{stacked=false;upd()}; B('bStack').onclick=()=>{stacked=true;upd()};
 B('bDiscus').onclick=()=>{shot=false;upd()}; B('bShot').onclick=()=>{shot=true;upd()};
 upd();
+</script>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg', svg=document.getElementById('sSvg');
+const steps=[
+ {t:'Prepare the spot and lay out foot pads',m:3},
+ {t:'Carry Q1 and place it',m:1.7},
+ {t:'Carry Q2 and place it',m:1.7},
+ {t:'Carry Q3 and place it',m:1.7},
+ {t:'Carry Q4 and place it',m:1.7},
+ {t:'Carry Q5 and place it',m:1.7},
+ {t:'Carry Q6 and place it',m:1.5},
+ {t:'Pin and lock all 6 seams',m:6},
+ {t:'Level the 12 feet',m:6},
+ {t:'Drive 6 stakes',m:3},
+ {t:'Fingertip flush check',m:2},
+ {t:'Drop in and bolt the shot insert',m:6},
+ {t:'Bolt on the toeboard',m:3}
+];
+// Carry 6 min + place 4 min = 10 min, shown together per section.
+let idx=0,timer=null;
+function pos(r,a){a=a*Math.PI/180;return [r*Math.cos(a),-r*Math.sin(a)];}
+function sec(r0,r1,a0,a1){
+ let pts=[];
+ for(let a=a0;a<=a1;a+=2)pts.push(pos(r1,a));
+ if(r0===0)pts.push([0,0]); else for(let a=a1;a>=a0;a-=2)pts.push(pos(r0,a));
+ return pts.map(p=>p.map(v=>v.toFixed(1)).join(',')).join(' ');
+}
+function add(tag,at,parent,text){const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);if(text)e.textContent=text;(parent||svg).appendChild(e);return e;}
+function render(){
+ while(svg.firstChild)svg.removeChild(svg.firstChild);
+ for(let k=0;k<6;k++){
+   const a=60*k;
+   if(idx>=0){for(const r of [500,1100]){const p=pos(r,a+30);add('rect',{x:p[0]-65,y:p[1]-65,width:130,height:130,fill:idx>=8?'#287a45':'#777'});}}
+ }
+ const placed=Math.min(6,idx);
+ for(let k=0;k<placed;k++){
+   const a0=60*k,a1=a0+60;
+   const g=add('g',{});
+   add('polygon',{points:sec(0,1370,a0+.5,a1-.5),fill:k%2?'#e2c48f':'#d9b77a',stroke:'#333','stroke-width':5},g);
+   add('polygon',{points:sec(1250,1300,a0+.5,a1-.5),fill:'#fff',stroke:'#555','stroke-width':3},g);
+   if(idx>=11)add('polygon',{points:sec(1067,1249,a0+.5,a1-.5),fill:'#9ec5e8',stroke:'#2b6ca3','stroke-width':5},g);
+   const p=pos(650,a0+30);add('text',{x:p[0],y:p[1],'text-anchor':'middle','font-size':110,'font-weight':700},g,'Q'+(k+1));
+   if(idx===k+1 && k>0){const c=pos(450,a0+30);add('animateTransform',{attributeName:'transform',type:'translate',from:c[0]+' '+c[1],to:'0 0',dur:'0.7s',fill:'freeze'},g);}
+ }
+ if(idx>=7)for(let k=0;k<6;k++){const a=60*k;const p=pos(0,a),q=pos(1370,a);add('line',{x1:p[0],y1:p[1],x2:q[0],y2:q[1],stroke:'#176b3a','stroke-width':14});for(const r of [440,1100]){const c=pos(r,a);add('circle',{cx:c[0],cy:c[1],r:32,fill:'#176b3a',stroke:'#fff','stroke-width':5});}}
+ if(idx>=9)for(let k=0;k<6;k++){const c=pos(1400,60*k+30);add('circle',{cx:c[0],cy:c[1],r:45,fill:'#222'});}
+ if(idx>=12)add('polygon',{points:sec(1067,1181,57,123),fill:'#fff',stroke:'#111','stroke-width':8});
+ let elapsed=steps.slice(0,idx+1).reduce((s,x)=>s+x.m,0);
+ document.getElementById('sText').textContent='Step '+(idx+1)+' of '+steps.length+': '+steps[idx].t+' - '+(Math.round(steps[idx].m*10)/10)+' min (elapsed '+(Math.round(elapsed*10)/10)+' of 39 min)';
+}
+function stop(){if(timer)clearInterval(timer);timer=null;document.getElementById('sPlay').textContent='Play';}
+document.getElementById('sPrev').onclick=()=>{stop();idx=Math.max(0,idx-1);render();};
+document.getElementById('sNext').onclick=()=>{stop();idx=Math.min(steps.length-1,idx+1);render();};
+document.getElementById('sPlay').onclick=()=>{if(timer){stop();return;}if(idx===steps.length-1){idx=0;render();}document.getElementById('sPlay').textContent='Pause';timer=setInterval(()=>{if(idx>=steps.length-1){stop();return;}idx++;render();},1600);};
+render();
+})();
 </script>
 </body></html>

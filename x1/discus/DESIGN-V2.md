@@ -6,7 +6,7 @@ Prepared 2026-12-31. Nothing bought, nobody contacted. v1 is kept in `../v1/`.
 
 | Choice | Default | Alternative |
 |---|---|---|
-| Plywood | **Exterior-grade ply** (1/2 in deck and ribs, 3/4 in rim, insert and toeboard) | Marine ply upgrade, about **+$700 to $1,000** (estimate) |
+| Plywood | **Exterior-grade ply** (1/2 in deck and ribs, 3/4 in rim, insert and toeboard) | Marine ply upgrade, about **+$746** (estimate) |
 | Use | **Practice use.** Check with officials before any sanctioned meet | Sanctioned meet: confirm toeboard length and portable-ring acceptance |
 | Toeboard | **NFHS**: 4 ft along the inside surface, 4 in high, 4-1/2 in wide | WA: 1.21 m chord (longer) |
 | Transport | **Six sections stacked in the truck bed**, coated faces padded with a moving blanket or foam between them | none needed |
@@ -29,7 +29,7 @@ Each section is also one piece across its width that fits on a 1220 mm sheet whe
 - **Rim and recess:** 3/4 in (18 mm) rim on top of the deck gives the 18 mm recess. NFHS max 19 mm; WA 14 to 26 mm. Same rules as v1, see `../v1/CONCEPT.md`.
 - **Shot insert:** 6 pieces of 3/4 in ply, one per section, split on the section joints (v1 had 8). Bolted down with countersunk bolts.
 - **Toeboard:** 6 layers of 3/4 in ply, NFHS size, bolted on for shot only.
-- **Joints:** each joint has 1 steel dowel (8 mm) for alignment and 2 draw latches underneath. No hinges. Push together, close latches. 6 joints, 12 latches, 6 dowels.
+- **Joints:** v2.1 uses under-deck aluminium splice ledges, vertical dowel pairs and cam bolts. No hinges. See SEAMS.md.
 - **Finish:** same polyaspartic + grit system as v1, every face and edge sealed. See TEST-PANEL.md.
 - **Grass:** leveling feet (2 per section, 12 total) on pads, 6 stake holes, drain holes, as v1.
 
@@ -53,16 +53,14 @@ Stack footprint 1370 x 1186 mm (53.9 x 46.7 in), inside 96 x 50 in. Six sections
 | Weight per piece | about 97 lb (44 kg) per half | about **18 lb (8 kg) of ply per section**, about 22 lb with hardware and coating |
 | Total ring weight (ply) | about 82 kg | about **48 kg** |
 | Parts | 84 | 82 (not fewer; the split into sections adds ribs and joints) |
-| Sheets | 7 marine 3/4 in | **11 exterior** (6 of 1/2 in, 5 of 3/4 in) in the checked layout |
-| Cost estimate | about $1,922 | about **$1,289** exterior (see BOM-V2.md) |
+| Sheets | 7 marine 3/4 in | **8 exterior** (5 of 1/2 in, 3 of 3/4 in), v2.1 layout |
+| Cost estimate | about $1,922 | about **$1,173** exterior (see BOM-V2.md) |
 | Transport size | 2740 x 1370 mm folded (107.9 in), longer than a 96 in bed | **1370 x 1186 mm (53.9 x 46.7 in)** stack, fits 96 x 50 in |
-| Joints | piano hinge, dowels, latches | dowels + draw latches, no hinge |
+| Joints | piano hinge, dowels, latches | dowels + splice ledges + cam bolts, no hinge |
 
 Weights assume exterior ply at about 540 kg/m3 and are estimates within about 15%.
 
 ## Open items
 
-- Sheet count is 11, more than v1's 7, because the layout is a simple fixed layout and the 18 mm sheets are only partly filled. A tighter layout could likely save 1 to 3 sheets.
-- Part count is 82, about the same as v1.
-- Four edge ribs are placed on 3/4 in sheets, so those ribs are 18 mm thick instead of 12 mm. Fine structurally, slightly heavier.
-- Deflection is calculated, not tested. Check it on the first section.
+- The A1-A5 arc rib DXFs are flat 12 mm wide strips. See DEFLECTION.md before cutting: those supports need to be made 50 mm deep, or the first section tested as cut.
+- Deflection is calculated, not tested. The dynamic estimate is 1.33 mm between ribs. Check the first section.
