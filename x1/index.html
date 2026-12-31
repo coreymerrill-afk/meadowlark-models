@@ -261,6 +261,45 @@
   }
 </style>
 <link rel="stylesheet" href="/coreyhq-back.css">
+
+<style id="shop-checklist-style">
+#sc{font-size:17px;line-height:1.4;min-width:0}
+#sc h2{font-size:25px}
+#sc h3{font-size:23px;margin:20px 0 12px;color:var(--text)}
+#sc h4{font-size:19px;line-height:1.3;margin:0 0 10px;color:var(--text)}
+#sc [hidden]{display:none!important}
+#sc .sc-card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:12px;margin:0;min-width:0}
+#sc .sc-measures{display:grid;grid-template-columns:1fr;gap:12px;margin:12px 0}
+#sc .sc-figure{display:block;background:#fff;border-radius:8px;padding:4px;margin:0 0 12px}
+#sc img{display:block;width:100%;height:auto;max-width:100%}
+#sc .sc-downloads{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 16px}
+#sc .sc-downloads a:only-child{grid-column:1/-1}
+#sc .sc-download{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:10px;border-radius:9px;background:var(--accent);color:var(--ink);font-weight:750;text-decoration:none;font-size:16px}
+#sc .sc-field{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;margin-top:6px}
+#sc .sc-input{display:flex;align-items:center;gap:6px;flex:0 0 48%}
+#sc .sc-input input{width:100%;min-width:0;min-height:48px;padding:8px 10px;border:1px solid #9e8b73;border-radius:8px;background:#fff;color:#1c1712;font:inherit;font-size:18px}
+#sc .sc-input b{width:28px;font-size:15px}
+#sc .sc-formula{background:var(--bg2);border-left:4px solid var(--accent);padding:12px;border-radius:6px}
+#sc .sc-switch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+#sc .sc-switch button{min-height:54px;border:1px solid var(--border);border-radius:9px;background:var(--bg3);color:var(--text);font:inherit;font-size:18px;font-weight:700;cursor:pointer}
+#sc .sc-switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+#sc .sc-note{color:#d2c4b2;font-size:15px}
+#sc .sc-progress-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 8px}
+#sc .sc-progress-row p{margin:0}
+#sc .sc-reset{min-height:48px;padding:8px 14px;border:1px solid var(--border);border-radius:8px;background:var(--bg3);color:var(--text);font:inherit;font-size:15px;cursor:pointer}
+#sc .sc-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+#sc .sc-list li{margin:0}
+#sc .sc-check{display:flex;align-items:flex-start;gap:14px;min-height:64px;padding:14px 12px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;cursor:pointer;touch-action:manipulation;overflow-wrap:anywhere}
+#sc .sc-check input{appearance:none;-webkit-appearance:none;flex:0 0 30px;width:30px;height:30px;margin:0;border:2px solid #e6daca;border-radius:5px;background:var(--bg);display:grid;place-content:center;cursor:pointer}
+#sc .sc-check input:checked{background:var(--ok);border-color:var(--ok)}
+#sc .sc-check input:checked::after{content:"";width:8px;height:16px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+#sc .sc-check input:focus-visible,#sc button:focus-visible,#sc a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#sc .sc-check:has(input:checked){background:#263324;border-color:#66835b}
+#sc .sc-check:has(input:checked)>span{color:#d2dfcb}
+@media print{
+ #panel-shopchecklist{display:none!important}
+}
+</style>
 </head>
 <body>
 <a class="coreyhq-back" href="https://coreyhq.com/" title="Back to CoreyHQ">← CoreyHQ</a>
@@ -270,6 +309,7 @@
   <p class="meta">A symmetric frame table. Build the two long sides on the floor, then stand them up.</p>
   <nav class="tabs" aria-label="Guide">
     <button type="button" data-tab="overview" class="active">Overview</button>
+    <button type="button" data-tab="shopchecklist">Shop</button>
     <button type="button" data-tab="shop">Shop &amp; cuts</button>
     <button type="button" data-tab="build">Build</button>
     <button type="button" data-tab="bed">Bed</button>
@@ -562,6 +602,36 @@
   </ul>
   <h3>Changing the height</h3>
   <p>The plywood top is one number in this file: <span data-fill="topconst">TOP_H = 36</span>, near the top of the script. Leg length, the end panels, and the 4×4 count follow it. The 40 mm bed puts the work surface about 1.6 in higher.</p>
+</section>
+<section id="panel-shopchecklist" class="panel" aria-label="Shop">
+<div id="sc">
+<section id="sc-measure">
+<h2>Measure this first</h2>
+<p>Do these three checks before cutting. Your entries and checkmarks are saved on this device.</p>
+<div class="sc-downloads"><a class="sc-download" href="/x1/shop/measure-card.pdf" download>Measure card (PDF)</a></div>
+<div class="sc-measures"><article class="sc-card"><h4>A. Dry-fit a leveling foot</h4><a class="sc-figure" href="/x1/shop/measure-a.png" target="_blank" rel="noopener" aria-label="Open larger image: A. Dry-fit a leveling foot diagram"><img src="/x1/shop/measure-a.png" alt="A. Dry-fit a leveling foot diagram"></a> <p>McMaster 6111K182 at mid-travel, with its rubber pad. Measure from the floor to the bottom of the wood. Target <b>2-3/8 in</b> → cut legs <b>32-15/16 in</b>.</p><div class="sc-fields"><label class="sc-field"><span>Foot height</span><span class="sc-input"><input type="text" data-measure="foot" autocomplete="off" aria-label="Foot height (in)"><b>in</b></span></label></div></article><article class="sc-card"><h4>B. Check plywood at purchase</h4><a class="sc-figure" href="/x1/shop/measure-b.png" target="_blank" rel="noopener" aria-label="Open larger image: B. Check plywood at purchase diagram"><img src="/x1/shop/measure-b.png" alt="B. Check plywood at purchase diagram"></a> <p>Measure the short width at both ends and record the smaller reading. Stand end strips need <b>15 in</b> from a full 48 in sheet. Nightstand slots assume <b>18 mm</b>.</p><div class="sc-fields"><label class="sc-field"><span>Stand sheet width</span><span class="sc-input"><input type="text" data-measure="ply-width" autocomplete="off" aria-label="Stand sheet width (in)"><b>in</b></span></label><label class="sc-field"><span>Stand sheet thickness</span><span class="sc-input"><input type="text" data-measure="ply-thick" autocomplete="off" aria-label="Stand sheet thickness (in)"><b>in</b></span></label><label class="sc-field"><span>Nightstand thickness</span><span class="sc-input"><input type="text" data-measure="night-thick" autocomplete="off" aria-label="Nightstand thickness (mm)"><b>mm</b></span></label></div></article><article class="sc-card"><h4>C. Measure inside the ACMER X1 Ultra</h4><a class="sc-figure" href="/x1/shop/measure-c.png" target="_blank" rel="noopener" aria-label="Open larger image: C. Measure inside the ACMER X1 Ultra diagram"><img src="/x1/shop/measure-c.png" alt="C. Measure inside the ACMER X1 Ultra diagram"></a> <p>Measure between the inside faces of the open frame. This sets the steel egg-crate bed and fire plate size. Minimum <b>2440 × 1220 mm</b>.</p><div class="sc-fields"><label class="sc-field"><span>Inside length</span><span class="sc-input"><input type="text" data-measure="machine-length" autocomplete="off" aria-label="Inside length (mm)"><b>mm</b></span></label><label class="sc-field"><span>Inside width</span><span class="sc-input"><input type="text" data-measure="machine-width" autocomplete="off" aria-label="Inside width (mm)"><b>mm</b></span></label></div></article></div>
+<p class="sc-formula"><strong>Leg length = 36 in − stand plywood thickness − foot height A.</strong> Use the corrected length for all six legs if the foot height differs by more than 1/16 in.</p>
+</section>
+<nav class="sc-switch" aria-label="Choose a build">
+<button type="button" data-sc-build="stand" aria-controls="sc-stand" aria-pressed="true">Stand</button>
+<button type="button" data-sc-build="nightstand" aria-controls="sc-nightstand" aria-pressed="true">Nightstand</button>
+</nav>
+<div class="sc-build" id="sc-stand" data-build="stand">
+<h3>Stand build checklist</h3>
+<div class="sc-downloads"><a class="sc-download" href="/x1/shop/stand-shop-sheet.pdf" download>Shop sheet (PDF)</a><a class="sc-download" href="/x1/shop/stand-build-packet.pdf" download>Full build packet</a></div>
+<h4>Cut order</h4><p class="sc-note">Red numbers show the cutting order. Tap a diagram to enlarge it.</p>
+<a class="sc-figure" href="/x1/shop/stand-lumber-cuts.png" target="_blank" rel="noopener" aria-label="Open larger image: Stand lumber cutting order, cuts 1 through 5"><img src="/x1/shop/stand-lumber-cuts.png" alt="Stand lumber cutting order, cuts 1 through 5"></a><a class="sc-figure" href="/x1/shop/stand-plywood-cuts.png" target="_blank" rel="noopener" aria-label="Open larger image: Stand plywood cutting order, cuts 6 through 10"><img src="/x1/shop/stand-plywood-cuts.png" alt="Stand plywood cutting order, cuts 6 through 10"></a>
+<div class="sc-progress-row"><p class="sc-note" data-progress="stand" aria-live="polite">0 / 12 done</p><button type="button" class="sc-reset" data-reset="stand">Reset checklist</button></div>
+<ol class="sc-list"><li><label class="sc-check"><input type="checkbox" data-check="stand-01"><span><strong>1. Cut rails and joists.</strong> Cuts 1–3. Keep L9 as a spare; mark crowns up.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-02"><span><strong>2. Dry-fit a padded foot; cut 6 legs.</strong> <b>D = 32-15/16″</b> with foot at <b>2-3/8″</b>. Put rubber pads on all <b>6 feet</b>.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-03"><span><strong>3. Build the front side on a blanket.</strong> Leg centers <b>3-1/4, 56-3/4, 110-1/4″</b> from left; tops flush.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-04"><span><strong>4. Build the back side to match.</strong> Bolt heads outside; nuts and washers inside.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-05"><span><strong>5. Lift sides upright; join and square ends.</strong> Diagonals <b>131-5/16″</b>, within <b>1/8″</b>; then tighten.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-06"><span><strong>6. Install 6 joists.</strong> <b>16″</b> on center, starting at <b>16-3/4″</b>; crowns up, tops flush.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-07"><span><strong>7. Level the frame and lock the feet.</strong> All <b>6 padded feet</b> must bear; do corners first, then middle.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-08"><span><strong>8. Cut plywood; install the 2 end panels.</strong> Cuts 6–10. Put G inside each end, top flush with rails.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-09"><span><strong>9. Dry-lay the deck; fasten the center top.</strong> Seams at <b>32-3/4 and 80-3/4″</b>, centered on joists.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-10"><span><strong>10. Fasten end tops; check deck.</strong> Diagonals within <b>1/8″</b>; straightedge gaps under <b>1/32″</b>.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-11"><span><strong>11. Relevel, lock all 6 feet, and push-test.</strong> Push ~<b>50 lb</b> in all 4 directions; no rocking or sliding.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="stand-12"><span><strong>12. Mark the centered machine outline.</strong> <b>2840 × 1635 mm</b>. Install steel bed before machine walls.</span></label></li></ol>
+</div><div class="sc-build" id="sc-nightstand" data-build="nightstand">
+<h3>Nightstand build checklist</h3>
+<div class="sc-downloads"><a class="sc-download" href="/x1/shop/nightstand-shop-sheet.pdf" download>Shop sheet (PDF)</a><a class="sc-download" href="/x1/shop/nightstand-build-packet.pdf" download>Full build packet</a></div>
+<h4>Cut order</h4><p class="sc-note">Red numbers show the cutting order. Tap a diagram to enlarge it. Black numbers identify nightstand parts. The diagram shows the used part of the sheet.</p>
+<a class="sc-figure" href="/x1/shop/nightstand-cuts.png" target="_blank" rel="noopener" aria-label="Open larger image: Nightstand laser sheet: red circles show cut order; black numbers identify parts"><img src="/x1/shop/nightstand-cuts.png" alt="Nightstand laser sheet: red circles show cut order; black numbers identify parts"></a>
+<div class="sc-progress-row"><p class="sc-note" data-progress="nightstand" aria-live="polite">0 / 14 done</p><button type="button" class="sc-reset" data-reset="nightstand">Reset checklist</button></div>
+<ol class="sc-list"><li><label class="sc-check"><input type="checkbox" data-check="nightstand-01"><span><strong>1. Measure plywood; vacuum the bed; set up.</strong> Slots fit <b>18 mm</b>. Import DXF at 1:1 in mm; cut <b>CUT</b> layer only; add tabs.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-02"><span><strong>2. Cut test pieces 16 and 17 first.</strong> Tab enters with <b>firm finger pressure</b> and sits flush. Record passes: ______</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-03"><span><strong>3. Cut the rest of the sheet in order 2–6.</strong> Holes → slots → small parts → drawer parts → large parts. Stay with the laser.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-04"><span><strong>4. Free, clean, and number the parts.</strong> Count <b>13 core parts</b> (+2 for wall mount). Remove char from glue joints.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-05"><span><strong>5. Dry-fit the carcass and drawer; take apart.</strong> All tabs flush. Top overhangs <b>20 mm</b> on all 4 sides.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-06"><span><strong>6. Glue and screw on both drawer runners.</strong> <b>4 × 1-1/4″</b> screws. Runner bottoms <b>410 mm</b> above feet.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-07"><span><strong>7. Glue and screw the shelf, back, and sides.</strong> <b>8 × 1-1/2″</b> screws. Check square before glue sets.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-08"><span><strong>8. Install the top; recheck square.</strong> <b>4 × 1-1/2″</b> screws. Diagonals within <b>1.6 mm</b>. Wait <b>24 hr</b> to load.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-09"><span><strong>9. Optional wall version: attach cleat backers.</strong> Do this before fitting the drawer. Center the cleat; test the hook.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-10"><span><strong>10. Build the drawer box.</strong> <b>8 × 1-1/2″</b> screws. Bottom raised <b>18 mm</b>; diagonals within <b>1.6 mm</b>.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-11"><span><strong>11. Attach the drawer face.</strong> <b>2 × 1-1/4″</b> screws. Overhang <b>5 mm</b> top and bottom; align pull slots.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-12"><span><strong>12. Finish the nightstand and fit the drawer.</strong> Apply <b>2 coats</b> of wipe-on poly. Drawer slides freely; side gaps <b>1.5 mm</b>.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-13"><span><strong>13. Stick felt under all 4 feet.</strong> Use <b>65–70 mm</b> strips. Check level and no rocking on the shop floor.</span></label></li><li><label class="sc-check"><input type="checkbox" data-check="nightstand-14"><span><strong>14. Optional: hang on the wall.</strong> Use <b>2 screws into wood studs</b>; check level. Load limit <b>10 kg</b>.</span></label></li></ol>
+</div>
+</div>
 </section>
 </main>
 <script>
@@ -3219,6 +3289,86 @@
   renderPieceSheet();
   wireUi();
   window.__x1CutCsv = cutCsv;
+})();
+</script>
+
+<script id="shop-checklist-script">
+(function(){
+ const root=document.getElementById('sc');
+ if(!root)return;
+ const key='x1-shop-checklist-v1';
+ let state={};
+ function load(){
+   try { const v=JSON.parse(localStorage.getItem(key)||'{}'); state=(v&&typeof v==='object'&&!Array.isArray(v))?v:{}; }
+   catch(e) { state={}; }
+ }
+ function save(k,v){
+   try {
+     const stored=JSON.parse(localStorage.getItem(key)||'{}');
+     if(stored&&typeof stored==='object'&&!Array.isArray(stored))state=stored;
+   }catch(e){}
+   state[k]=v;
+   persist();
+ }
+ function persist(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
+ function update(){
+   root.querySelectorAll('[data-build]').forEach(function(build){
+     const boxes=Array.from(build.querySelectorAll('[data-check]'));
+     const done=boxes.filter(function(b){return b.checked;}).length;
+     build.querySelector('[data-progress]').textContent=done+' / '+boxes.length+' done';
+   });
+ }
+ function choose(id){
+   if(id!=='stand'&&id!=='nightstand')id='stand';
+   root.querySelectorAll('[data-build]').forEach(function(b){b.hidden=b.dataset.build!==id;});
+   root.querySelectorAll('[data-sc-build]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.scBuild===id));});
+ }
+ function restore(){
+   root.querySelectorAll('[data-check]').forEach(function(b){b.checked=state[b.dataset.check]===true;});
+   root.querySelectorAll('[data-measure]').forEach(function(b){
+     const v=state['measure-'+b.dataset.measure];
+     b.value=typeof v==='string'?v:'';
+   });
+   choose(state.selected||'stand');
+   update();
+ }
+ root.querySelectorAll('[data-check]').forEach(function(b){
+   b.addEventListener('change',function(){save(b.dataset.check,b.checked);update();});
+ });
+ root.querySelectorAll('[data-measure]').forEach(function(b){
+   b.addEventListener('input',function(){save('measure-'+b.dataset.measure,b.value);});
+ });
+ root.querySelectorAll('[data-sc-build]').forEach(function(b){
+   b.addEventListener('click',function(){choose(b.dataset.scBuild);save('selected',b.dataset.scBuild);});
+ });
+ root.querySelectorAll('[data-reset]').forEach(function(b){
+   b.addEventListener('click',function(){
+     const id=b.dataset.reset;
+     if(!window.confirm('Clear all checkmarks for the '+id+'?'))return;
+     root.querySelectorAll('#sc-'+id+' [data-check]').forEach(function(c){c.checked=false;save(c.dataset.check,false);});
+     update();
+   });
+ });
+ window.addEventListener('storage',function(e){if(e.key===key||e.key===null){load();restore();}});
+ load();restore();
+ function openHash(){
+   if(location.hash==='#shop-checklist'){
+     const tab=document.querySelector('nav.tabs button[data-tab="shopchecklist"]');
+     if(tab){tab.click();document.getElementById('main').scrollTop=0;window.scrollTo(0,0);tab.scrollIntoView({block:'nearest',inline:'nearest'});}
+   }
+ }
+ window.addEventListener('hashchange',openHash);
+ document.querySelectorAll('nav.tabs button').forEach(function(b){
+   b.addEventListener('click',function(){
+     if(b.dataset.tab==='shopchecklist'){
+       try{history.replaceState(null,'',location.pathname+location.search+'#shop-checklist');}catch(e){}
+       document.getElementById('main').scrollTop=0;
+     }else if(location.hash==='#shop-checklist'){
+       try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+     }
+   });
+ });
+ openHash();
 })();
 </script>
 </body>
