@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portable folding discus / shot put ring - X1</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d1d1f;background:#fafafa;line-height:1.5}
+header{background:#1f3b2d;color:#fff;padding:18px 16px}
+main{max-width:1100px;margin:auto;padding:16px}
+section{background:#fff;border:1px solid #e3e3e3;border-radius:12px;padding:16px;margin:16px 0}
+h1{margin:0;font-size:1.6rem} h2{margin-top:0}
+img{max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f1f1f1}
+button{font-size:1rem;padding:10px 16px;margin:4px;border-radius:8px;border:1px solid #1f3b2d;background:#fff;cursor:pointer}
+button.on{background:#1f3b2d;color:#fff}
+#front{transition:transform 1s ease; transform-box: view-box; transform-origin: 0 0;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.note{background:#fff7e0;border-left:4px solid #e0a800;padding:8px 12px}
+</style></head><body>
+<header><h1>Portable folding discus ring that converts to shot put</h1>
+<div>Concept and build plan for the ACMER X1 Ultra. Designed to NFHS rules, with World Athletics noted. Nothing purchased.</div></header>
+<main>
+<section><h2>Model</h2>
+<p>Use the buttons to open or fold the ring, and to drop in the shot put insert and toeboard.</p>
+<div><button id="bOpen" class="on">Open</button><button id="bFold">Folded</button> <button id="bDiscus" class="on">Discus</button><button id="bShot">Shot put</button></div>
+<div style="display:flex;justify-content:center">
+<svg id="ring" viewBox="-1700 -1700 3400 3400" width="100%" style="max-width:620px;background:#eef5ea;border-radius:12px">
+  <g id="back">
+    <path d="M -1368 1 A 1368 1368 0 0 0 1368 1 Z" fill="#d9b77a" stroke="#333"/>
+    <path d="M -1250 1 A 1250 1250 0 0 0 1250 1" fill="none" stroke="#fff" stroke-width="50"/>
+    <g class="shot" opacity="0">
+      <path d="M -1249 1 A 1249 1249 0 0 0 1249 1 L 1067 1 A 1067 1067 0 0 1 -1067 1 Z" fill="#9ec5e8" stroke="#2b6ca3"/>
+    </g>
+  </g>
+  <g id="front">
+    <path d="M -1368 -1 A 1368 1368 0 0 1 1368 -1 Z" fill="#e2c48f" stroke="#333"/>
+    <path d="M -1250 -1 A 1250 1250 0 0 1 1250 -1" fill="none" stroke="#fff" stroke-width="50"/>
+    <g class="shot" opacity="0">
+      <path d="M -1249 -1 A 1249 1249 0 0 1 1249 -1 L 1067 -1 A 1067 1067 0 0 0 -1067 -1 Z" fill="#9ec5e8" stroke="#2b6ca3"/>
+      <path d="M -610 -1067 A 1067 1067 0 0 1 610 -1067 L 545 -951 A 1140 1140 0 0 0 -545 -951 Z" fill="#fff" stroke="#333"/>
+    </g>
+  </g>
+  <line x1="-1500" y1="0" x2="1500" y2="0" stroke="red" stroke-dasharray="30 20" stroke-width="6"/>
+  <rect x="1300" y="-25" width="750" height="51" fill="#fff" stroke="#333"/>
+  <rect x="-2050" y="-25" width="750" height="51" fill="#fff" stroke="#333"/>
+  <text x="0" y="-1500" text-anchor="middle" font-size="90" id="lbl">Open: discus</text>
+</svg>
+</div>
+<p class="note">The folded view shows the back half swung over onto the front half around the hinge on the fold line. Folded size is about 2740 x 1370 x 136 mm.</p>
+</section>
+<section><h2>Drawings</h2><div class="grid">
+<figure><img src="plan-view.png" alt="Plan view"><figcaption>Plan view</figcaption></figure>
+<figure><img src="cross-section.png" alt="Cross-section"><figcaption>Cross-section</figcaption></figure>
+<figure><img src="fold-hinge-detail.png" alt="Fold and hinge"><figcaption>Fold and hinge</figcaption></figure>
+<figure><img src="shot-insert-toeboard.png" alt="Shot insert and toeboard"><figcaption>Shot insert and toeboard</figcaption></figure>
+<figure><img src="grass-setup.png" alt="Grass setup"><figcaption>Grass setup</figcaption></figure>
+</div></section>
+<section id="concept"><h1>Portable folding discus / shot put ring: concept</h1>
+<p>Prepared 2026-12-31 for Corey. Nothing has been bought and nobody has been contacted.</p>
+<h2>Rulebook</h2>
+<p><strong>Designed to NFHS Track &amp; Field rules (US high school), with World Athletics (WA) noted.</strong> NFHS is the rulebook for Montana high school track, and the March 2027 season is a high school season. Where the two differ, the design meets both if it can. Where it can't, it follows NFHS and the difference is flagged.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>NFHS</th>
+<th>World Athletics</th>
+<th>Design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Discus circle inside diameter</td>
+<td>8 ft 2-1/2 in (2.50 m)</td>
+<td>2.50 m ± 0.005 m</td>
+<td>2500 mm</td>
+</tr>
+<tr>
+<td>Shot circle inside diameter</td>
+<td>7 ft (2.134 m)</td>
+<td>2.135 m ± 0.005 m</td>
+<td>2133.6 mm (inside WA ±5 mm)</td>
+</tr>
+<tr>
+<td>Rim / band</td>
+<td>metal, wood or plastic band, <strong>not more than 3/4 in (19 mm)</strong> above the level of the circle; on hard surfaces a painted 2 in line may replace the band</td>
+<td>band iron, steel or other suitable material, <strong>at least 6 mm thick</strong>, top flush with the ground outside, inside and top white</td>
+<td>18 mm marine ply rim, 50 mm wide radially, painted white</td>
+</tr>
+<tr>
+<td>Recess (inside surface below rim top)</td>
+<td>set by the 3/4 in maximum rise</td>
+<td>inside surface level and <strong>20 mm ± 6 mm</strong> (14 to 26 mm) below the upper edge of the rim</td>
+<td><strong>18 mm</strong>, which meets both</td>
+</tr>
+<tr>
+<td>Lines outside the circle</td>
+<td>projecting lines <strong>2 in (5 cm) wide x 8 in (20 cm) long</strong>, on the diameter extended, marking the back half; required for discus and shot</td>
+<td>white line <strong>50 mm wide</strong>, extending <strong>at least 0.75 m</strong> on either side; its rear edge is the prolongation of the diameter</td>
+<td>4 loose white boards, 51 x 750 mm, laid on the grass. They meet both lengths</td>
+</tr>
+<tr>
+<td>Toeboard (stop board)</td>
+<td>arc, inner edge coincides with inner edge of circle, firmly fixed; <strong>4 ft (1.22 m) along the inside surface</strong>, <strong>4 in (10 cm) high</strong>, <strong>4-1/2 in (11.4 cm) wide</strong></td>
+<td>white, arc; <strong>chord 1.21 m ± 0.01 m</strong>; <strong>0.112 to 0.30 m wide</strong>; <strong>0.10 m ± 0.008 m</strong> high relative to the inside of the circle</td>
+<td>inside arc 4 ft, 114 mm wide, 102 mm high above the shot surface. <strong>See flag below</strong></td>
+</tr>
+<tr>
+<td>Tolerance</td>
+<td>no diameter tolerance stated in the NFHS text found</td>
+<td>± 5 mm on both diameters</td>
+<td>build to ± 3 mm, checked at 4 diameters</td>
+</tr>
+<tr>
+<td>Conversion ring</td>
+<td>not addressed in the NFHS text found</td>
+<td>WA allows the hammer to be thrown from the discus circle when a circular ring reduces it from 2.50 m to 2.135 m; the ring should preferably be a colour other than white</td>
+<td>drop-in ring insert, same idea</td>
+</tr>
+<tr>
+<td>Portable circles</td>
+<td>not addressed in the NFHS text found</td>
+<td>"In the Shot Put, a portable circle meeting these specifications is permissible."</td>
+<td>portable</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Flag: toeboard length.</strong> NFHS says "4 feet in length along the inside surface", which reads as an arc length of 4 ft. That gives a chord of about 1.153 m. WA specifies a chord of 1.21 m ± 0.01 m, which is an arc of about 1.287 m. <strong>The design follows NFHS (4 ft arc).</strong> A WA-length toeboard would be a different cut of the same part. Check this with the local officials before any sanctioned meet.</p>
+<p><strong>Flag: rim top and the ground outside.</strong> WA wants the rim top flush with the ground outside. A portable ring sits on top of the grass, so the rim top is about 86 mm above the grass (18 mm deck + 50 mm ribs + feet). The 70 mm apron outside the rim is flush with the rim top, so the "ground" right next to the rim is level with it. Permanent circles meet this exactly; portable ones can't. Practice use can relax it.</p>
+<p><strong>Practice use:</strong> for practice only, the diameter tolerance, the white lines and the rim colour can be relaxed, and the cage matters more than the markings. The design is still built to spec.</p>
+<h3>Sources</h3>
+<ul>
+<li>WA Technical Rules, Book C C2.1, Throwing Events (Throwing Circle, white lines, Stop Board), PDF modified 2026-02-02: https://atletiekregels.nl/wa/field-events/throw/field-general-throws.pdf (mirror of the WA text; WA index: https://worldathletics.org/about-iaaf/documents/technical-information)</li>
+<li>NFHS discus circle, Rule 6-9 Art. 7-8, as reproduced by SDHSAA: https://www.sdhsaa.com/Officials/TF-DiscusCage.pdf</li>
+<li>NFHS discus and shot put circle and stopboard text, MIAA diagram guide: https://www.miaa.net/sites/default/files/2024-04/court_field_diagram_guide_track.pdf</li>
+<li>NFHS shot put venue checks (7 ft circle, stop board 4 ft x 4 in x 4-1/2 in, projecting lines 2 in x 8 in), HHSAA officials guidelines supplementing NFHS: https://hhsaa.org/assets/content/sports/track_field/tournament/2024/HHSAA-Guidelines-for-Officials-v4-12-2024.pdf</li>
+<li>NFHS 2027 rule changes (no change to circle dimensions): https://nfhs.org/sports/track-field/rules</li>
+<li>Commercial drop-in conversion inserts (precedent): https://www.everythingtrackandfield.com/Porta-Circle-Discus-to-Shot-Hammer-Weight-Circle-Conversion-Inserts/</li>
+</ul>
+<p>The NFHS rule book itself is behind the NFHS digital platform. The NFHS wording above comes from state-association documents that reproduce it.</p>
+<h2>Why segments</h2>
+<p>The ring is 2740 mm across the outside. A 4x8 sheet is 1220 x 2440 mm, and the X1 work area is 1250 x 2450 mm. A half circle is 2740 x 1370 mm, so it fits on no sheet. Each half is therefore built from:
+- 1 inner half-disk, radius 1150 mm (2300 x 1149 mm, fits along the sheet length), and
+- 4 outer ring segments of 45 degrees (1047 x 311 mm).</p>
+<p>The fold line is the left-right diameter, and the outer-ring seams sit at 0, 45, 90 ... degrees, so the fold line is also a seam.</p>
+<h2>Options</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>A. Marine ply deck on ply ribs, polyaspartic + grit</th>
+<th>B. HDPE top on a ply frame</th>
+<th>C. Hybrid: ply deck, aluminium rim and hinge edge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feel</td>
+<td>Closest to concrete: hard ply under a textured polyaspartic coat with grit, the same kind of finish as the shop floor</td>
+<td>Waxy and slick when wet unless it is textured; sounds and feels like plastic</td>
+<td>Same as A on the surface</td>
+</tr>
+<tr>
+<td>Coating adhesion</td>
+<td>Good on sanded, sealed wood with the maker's primer</td>
+<td><strong>Poor.</strong> HDPE is a low-surface-energy plastic. Coatings need flame or corona treatment plus a special primer, and even then grit coats can peel under spikes and wet/dry cycles</td>
+<td>Good</td>
+</tr>
+<tr>
+<td>Durability / water</td>
+<td>Marine ply has waterproof glue and no core voids; every face and edge gets sealed. Recoatable</td>
+<td>HDPE is waterproof, but UV makes it expand and contract, which moves joints</td>
+<td>Good; aluminium does not rot</td>
+</tr>
+<tr>
+<td>Weight (ring only)</td>
+<td>about 82 kg of ply, about 41 kg per half</td>
+<td>HDPE is about 950 kg/m3, heavier than ply for the same thickness</td>
+<td>similar to A, plus aluminium</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>7 sheets marine ply plus coating</td>
+<td>HDPE sheet is expensive and not stocked locally in 4x8 x 3/4 in as far as found</td>
+<td>A plus aluminium flat bar and more fasteners</td>
+</tr>
+<tr>
+<td>Build effort</td>
+<td>Laser-cut ply, glue and screw. Simple</td>
+<td>Cutting HDPE with a diode laser melts and leaves a poor edge; needs the CNC</td>
+<td>Extra fitting and drilling of metal</td>
+</tr>
+<tr>
+<td>Fold simplicity</td>
+<td>One piano hinge on the underside</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+</tbody>
+</table>
+<h2>Recommendation: Option A</h2>
+<p>Use a sealed 3/4 in marine plywood deck on 50 mm-tall plywood ribs, with a polyaspartic and grit topcoat. It is the simplest build, it gives the concrete-like feel Corey asked for, and the coating is one he already knows. HDPE is rejected because it is hard to coat reliably and hard to cut cleanly with the diode laser. The hybrid adds metal work without improving the throwing surface.</p>
+<p>Each half is a deck with ribs under it, not a closed torsion box. That keeps it lighter, lets water drain out from underneath, and leaves the underside open for the hinge, latches and leveling feet.</p>
+<p><img alt="Plan view" src="plan-view.png" /></p></section>
+<section id="design"><h1>Recommended design: marine plywood folding discus ring with shot put drop-in</h1>
+<p>Rulebook: NFHS, with World Athletics noted. See CONCEPT.md for sources and flags.</p>
+<h2>Dimensions</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Discus inside diameter</td>
+<td>2500 mm (radius 1250)</td>
+</tr>
+<tr>
+<td>Shot inside diameter (insert)</td>
+<td>2133.6 mm (radius 1066.8)</td>
+</tr>
+<tr>
+<td>Discus rim</td>
+<td>radius 1250 to 1300 (50 mm wide), 18 mm thick, white</td>
+</tr>
+<tr>
+<td>Apron outside the rim</td>
+<td>radius 1300 to 1370 (70 mm)</td>
+</tr>
+<tr>
+<td>Outside diameter</td>
+<td>2740 mm (107.9 in)</td>
+</tr>
+<tr>
+<td>Recess</td>
+<td>18 mm (rim thickness), less about 0.5 mm if the coating builds up; target 17 to 19 mm</td>
+</tr>
+<tr>
+<td>Deck</td>
+<td>18 mm (3/4 in) marine plywood</td>
+</tr>
+<tr>
+<td>Ribs under the deck</td>
+<td>18 mm marine ply on edge, 50 mm tall</td>
+</tr>
+<tr>
+<td>Height to rim top above the feet</td>
+<td>about 68 mm, plus the leveling feet</td>
+</tr>
+<tr>
+<td>Fold gap</td>
+<td>2 mm</td>
+</tr>
+<tr>
+<td>Inner deck / outer ring split</td>
+<td>radius 1150</td>
+</tr>
+</tbody>
+</table>
+<h2>Parts</h2>
+<ul>
+<li><strong>Deck:</strong> D1A and D1B inner half-disks, plus D2-1 to D2-8 outer ring segments.</li>
+<li><strong>Ribs:</strong> R1 fold-edge ribs (2 per half), R2 and R3 ring ribs, R4 and R5 radial ribs, R6 centre ribs. Glued and screwed up into the deck.</li>
+<li><strong>Splice plates:</strong> P1-1 to P1-8, under the seams between deck pieces, screwed from below.</li>
+<li><strong>Rim:</strong> M1-1 to M1-8, glued and screwed from below.</li>
+<li><strong>Shot insert:</strong> S1-1 to S1-8.</li>
+<li><strong>Toeboard:</strong> T1-1 to T1-6, laminated.</li>
+<li><strong>White line boards:</strong> L1 to L4.</li>
+</ul>
+<p><img alt="Cross-section" src="cross-section.png" /></p>
+<h2>Fold and hinge</h2>
+<ul>
+<li>A continuous stainless steel piano hinge, about 2.6 m long, is screwed to the underside of the two fold-edge ribs. The hinge pin sits below the deck, so nothing sticks up into the throwing surface.</li>
+<li>4 pairs of 10 mm brass dowels in the fold-edge ribs line up the halves, so one half cannot sit higher than the other.</li>
+<li>4 stainless draw latches underneath pull the halves together and lock them.</li>
+<li>Folded, the ribs face each other and the coated faces are on the outside. Strap a foam or carpet pad over each coated face.</li>
+<li>Because the hinge is underneath, the coated faces are outside when folded. If Corey would rather have the coated faces protected inside, the halves can instead be unbolted and stacked face to face. That needs 4 more latches and no hinge, but it is less convenient.</li>
+</ul>
+<p><img alt="Fold and hinge" src="fold-hinge-detail.png" /></p>
+<h2>Shot put drop-in insert</h2>
+<ul>
+<li>8 curved pieces of 18 mm marine ply, from radius 1066.8 to 1249 mm, drop into the discus ring against the inside of the discus rim.</li>
+<li>They are the same thickness as the rim, so their top is flush with the rim top. Their inner edge becomes the shot rim and is painted white.</li>
+<li>Each piece is held by 2 countersunk bolts into threaded inserts in the deck, so it cannot shift during a put.</li>
+<li>The insert pieces are split at the fold line, so each half keeps its own pieces if wanted. Take them out before folding.</li>
+<li><strong>Toeboard:</strong> sits at the front, centred on the throwing direction. Its inner face lines up with the inside edge of the shot insert. It is held by 3 bolts from underneath through the insert and deck. It is used for shot put only and comes off for discus.</li>
+<li>WA says the conversion ring should preferably be a colour other than white so the white lines stay visible. Paint the insert top grey or blue, and only its inner edge white.</li>
+</ul>
+<p><img alt="Shot insert and toeboard" src="shot-insert-toeboard.png" /></p>
+<h2>Grass: leveling, stability, drainage, anchoring</h2>
+<ul>
+<li><strong>Leveling:</strong> 8 heavy-duty 1/2"-13 swivel leveling feet (the same kind chosen for the X1 stand), 4 per half, threaded into tee nuts in blocks under the ribs. Each foot stands on a 150 mm plywood or rubber pad so it does not sink into soft ground. Level with a 4 ft level across several directions.</li>
+<li><strong>Stability:</strong> the ribs spread the load. On soft ground, add pads.</li>
+<li><strong>Drainage:</strong> 12 holes of 12 mm through the deck, just inside the rim. The underside is open between the ribs, so water runs out sideways. Keep the fold gap clear.</li>
+<li><strong>Anchoring:</strong> 8 holes of 20 mm in the apron take angled steel stakes or 12 in landscape spikes, driven outward.</li>
+</ul>
+<p><img alt="Grass setup" src="grass-setup.png" /></p>
+<h2>Coating system</h2>
+<ol>
+<li>Sand the deck to 80-120 grit. Round the top edges slightly.</li>
+<li>Seal every face and edge, including the underside and all cut edges, with a penetrating epoxy sealer or the polyaspartic maker's primer. Edges soak up water first, so seal them twice.</li>
+<li>Roll one coat of polyaspartic on the top.</li>
+<li>Broadcast 30-40 grit aluminium oxide or silica sand into the wet coat to refusal. This gives the concrete-like grip. NFHS notes a concrete surface with about 1/64 in roughness is recommended for shot.</li>
+<li>Sweep off the loose grit, then roll a thin polyaspartic topcoat to lock the grit in but leave the texture.</li>
+<li>Paint the rim top and inside face white with a compatible exterior paint or a tinted coat.</li>
+<li>Recoat the top when the grit wears smooth.</li>
+</ol>
+<p><strong>HDPE:</strong> not recommended. See CONCEPT.md.</p>
+<h2>Weight and transport</h2>
+<p>Assumes marine fir plywood at about 600 kg/m3. Treat these as estimates within about 15%.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Estimate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One ring half (deck, ribs, rim, splices, hardware)</td>
+<td>about 44 kg (97 lb)</td>
+</tr>
+<tr>
+<td>Both halves folded</td>
+<td>about 88 kg (194 lb)</td>
+</tr>
+<tr>
+<td>Shot insert, all 8 pieces</td>
+<td>about 15 kg (33 lb)</td>
+</tr>
+<tr>
+<td>Toeboard</td>
+<td>about 10 kg (22 lb)</td>
+</tr>
+<tr>
+<td>Line boards</td>
+<td>about 2 kg</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Each half is a two-person lift. Add 2 rope or strap handles per half on the apron edge.</li>
+<li>Folded size is about 2740 x 1370 x 136 mm (107.9 x 53.9 x 5.4 in).</li>
+<li><strong>Pickup:</strong> 107.9 in is longer than an 8 ft bed (96 in). It fits an 8 ft bed with the tailgate down (about 115 in), strapped and flagged. In a shorter bed it only fits on a diagonal if the bed is wide enough, which most are not, so plan on the tailgate down or a trailer.</li>
+<li>A furniture dolly or two small wheels strapped to one end lets one person roll the folded ring.</li>
+</ul></section>
+<section id="bom"><h1>Priced BOM (no purchases)</h1>
+<p>Prices are <strong>estimates in USD, checked 2026-12-31</strong>, before tax and delivery. Home Depot and Lowe's product pages returned 403 to the box, so big-box prices are estimates from earlier project records or typical prices. Nothing was confirmed live for Missoula today. Marine plywood is not priced by the Missoula yards online (Boyce 406-728-7100 and Builders FirstSource 406-728-4750 are call-for-quote).</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align: right;">Qty</th>
+<th style="text-align: right;">Unit est.</th>
+<th style="text-align: right;">Line est.</th>
+<th>Source / link</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3/4 in marine plywood, 4x8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">$160</td>
+<td style="text-align: right;">$1,120</td>
+<td><a href="https://www.homedepot.com/p/3-4-in-x-4-ft-x-8-ft-AB-Marine-Grade-Plywood-726540/202084532">Home Depot 3/4 AB marine</a>; local yards call</td>
+<td>Estimate. 2026 published range for 3/4 marine is about $137 to $306 per sheet (<a href="https://www.thepricer.org/marine-grade-plywood-cost/">thepricer.org</a>)</td>
+</tr>
+<tr>
+<td>Polyaspartic clear kit, 2 gal</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$200</td>
+<td style="text-align: right;">$200</td>
+<td><a href="https://www.homedepot.com/p/ARMORPOXY-2-Gallon-Clear-Gloss-Polyaspartic-Coating-2-Part-Epoxy-Khaki-Tan-Gloss-Interior-Concrete-Basement-and-Garage-Floor-Paint-160020/327374471">ArmorPoxy 2 gal polyaspartic, Home Depot</a></td>
+<td>Estimate; or use the coating Corey already has for the shop floor</td>
+</tr>
+<tr>
+<td>Epoxy sealer / primer, 1 gal</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$70</td>
+<td style="text-align: right;">$70</td>
+<td>same makers</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Aluminium oxide grit, 30-40 grit, 10 lb</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$40</td>
+<td style="text-align: right;">$40</td>
+<td><a href="https://exteriorcoatings.com/product/high-wear-abrasion-resistant-additive-for-urethane-and-polyaspartic-coatings/">Exterior Coatings anti-slip additive</a></td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>White exterior paint, 1 qt</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$20</td>
+<td style="text-align: right;">$20</td>
+<td>HD / Lowe's</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Stainless piano hinge, 1-1/2 in open width, 72 in (cut to length, 2 pieces)</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$45</td>
+<td style="text-align: right;">$90</td>
+<td>hardware supplier / Amazon</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Stainless draw latch</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">$9</td>
+<td style="text-align: right;">$36</td>
+<td>HD / Amazon</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Brass rod 10 mm, 12 in, for dowels</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$12</td>
+<td style="text-align: right;">$24</td>
+<td>hardware</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>1/2"-13 heavy-duty swivel leveling feet</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">$14.22</td>
+<td style="text-align: right;">$113.76</td>
+<td><a href="https://www.mcmaster.com/6111K182/">McMaster 6111K182</a></td>
+<td>Same foot as the X1 stand; price from stand list v1.16</td>
+</tr>
+<tr>
+<td>1/2"-13 tee nuts</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">~$2.30</td>
+<td style="text-align: right;">$18</td>
+<td>McMaster 12-pack $27.47</td>
+<td>Estimate from stand list</td>
+</tr>
+<tr>
+<td>Leveling foot pads, 150 mm, rubber or ply</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">$4</td>
+<td style="text-align: right;">$32</td>
+<td>HD</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>12 in steel landscape spikes / stakes</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">$2.50</td>
+<td style="text-align: right;">$20</td>
+<td>HD / Lowe's</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Stainless wood screws, #8, assorted</td>
+<td style="text-align: right;">3 boxes</td>
+<td style="text-align: right;">$12</td>
+<td style="text-align: right;">$36</td>
+<td>HD / Lowe's</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Titebond III glue, 16 oz</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$10.98</td>
+<td style="text-align: right;">$21.96</td>
+<td><a href="https://www.lowes.com/pd/Titebond-16-Oz-III-Ultimate-Wood-Glue/1017425">Lowe's</a></td>
+<td>Nightstand packet price, 2026-12-30</td>
+</tr>
+<tr>
+<td>1/4"-20 threaded inserts + countersunk bolts (insert and toeboard)</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">$1.20</td>
+<td style="text-align: right;">$26.40</td>
+<td>HD</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Strap handles</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">$6</td>
+<td style="text-align: right;">$24</td>
+<td>HD</td>
+<td>Estimate</td>
+</tr>
+<tr>
+<td>Foam pads for transport</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$15</td>
+<td style="text-align: right;">$30</td>
+<td>HD</td>
+<td>Estimate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Estimated total: about $1,922</strong>, of which marine plywood is about $1,120.</p>
+<p><strong>Lower-cost option:</strong> exterior (ACX) fir plywood instead of marine, about $46 to $60 a sheet, would save roughly $700 to $800. It has more core voids and is less water-resistant, so it would need very thorough sealing. Marine is recommended for a ring that lives outdoors.</p></section>
+<section id="cut"><h1>Cut list and X1 nesting</h1>
+<p>Material: 3/4 in (18 mm) marine plywood, 1220 x 2440 mm sheets. All cuts are laser through-cuts. Bolt holes for hardware are drilled at assembly, except the stake and drain holes, which can be laser-cut.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th style="text-align: right;">Qty</th>
+<th>Description</th>
+<th>Size (bounding box)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1A, D1B</td>
+<td style="text-align: right;">2</td>
+<td>inner deck half-disk, radius 1150, trimmed at the fold line</td>
+<td>2300 x 1149</td>
+</tr>
+<tr>
+<td>D2-1 .. D2-8</td>
+<td style="text-align: right;">8</td>
+<td>outer deck ring segment, radius 1150 to 1370, 45 degrees</td>
+<td>1047 x 311</td>
+</tr>
+<tr>
+<td>R1A1, R1A2, R1B1, R1B2</td>
+<td style="text-align: right;">4</td>
+<td>fold-edge rib, 50 mm tall</td>
+<td>1354 x 50</td>
+</tr>
+<tr>
+<td>R2-1 .. R2-8</td>
+<td style="text-align: right;">8</td>
+<td>ring rib, radius 560 to 610</td>
+<td>437 x 89</td>
+</tr>
+<tr>
+<td>R3-1 .. R3-8</td>
+<td style="text-align: right;">8</td>
+<td>ring rib, radius 1090 to 1140</td>
+<td>817 x 126</td>
+</tr>
+<tr>
+<td>R4-1 .. R4-8</td>
+<td style="text-align: right;">8</td>
+<td>radial rib, inner</td>
+<td>480 x 50</td>
+</tr>
+<tr>
+<td>R5-1 .. R5-8</td>
+<td style="text-align: right;">8</td>
+<td>radial rib, outer</td>
+<td>190 x 50</td>
+</tr>
+<tr>
+<td>R6-1 .. R6-4</td>
+<td style="text-align: right;">4</td>
+<td>centre rib</td>
+<td>440 x 50</td>
+</tr>
+<tr>
+<td>M1-1 .. M1-8</td>
+<td style="text-align: right;">8</td>
+<td>discus rim, radius 1250 to 1300</td>
+<td>993 x 149</td>
+</tr>
+<tr>
+<td>S1-1 .. S1-8</td>
+<td style="text-align: right;">8</td>
+<td>shot insert, radius 1066.8 to 1249</td>
+<td>955 x 267</td>
+</tr>
+<tr>
+<td>T1-1 .. T1-6</td>
+<td style="text-align: right;">6</td>
+<td>toeboard layer</td>
+<td>1278 x 284</td>
+</tr>
+<tr>
+<td>L1 .. L4</td>
+<td style="text-align: right;">4</td>
+<td>white line board, 51 x 750</td>
+<td>750 x 51</td>
+</tr>
+<tr>
+<td>P1-1 .. P1-8</td>
+<td style="text-align: right;">8</td>
+<td>splice plate, 220 x 90</td>
+<td>220 x 90</td>
+</tr>
+</tbody>
+</table>
+<p><strong>84 parts on 7 sheets.</strong> The layout is a simple shelf layout, checked with shapely: every part is inside the sheet with a 12 mm margin, and parts are at least 6 mm apart. See <code>nest-check.txt</code>.</p>
+<p>The two inner half-disks each take most of a sheet. The layout is not packed for best yield; sheets 4 to 7 have spare room.</p>
+<p>Files:
+- <code>dxf/discus-nest-sheet-1.dxf</code> .. <code>dxf/discus-nest-sheet-7.dxf</code> (sheet outline on layer SHEET, cuts on CUT, labels on LABEL)
+- <code>dxf/parts/*.dxf</code> (one file per part)
+- <code>nest-sheet-1.png</code> .. <code>nest-sheet-7.png</code></p>
+<p><img alt="Sheet 1" src="nest-sheet-1.png" />
+<img alt="Sheet 3" src="nest-sheet-3.png" /></p><p>DXF: <a href="dxf/discus-nest-sheet-1.dxf">sheet 1</a> <a href="dxf/discus-nest-sheet-2.dxf">sheet 2</a> <a href="dxf/discus-nest-sheet-3.dxf">sheet 3</a> <a href="dxf/discus-nest-sheet-4.dxf">sheet 4</a> <a href="dxf/discus-nest-sheet-5.dxf">sheet 5</a> <a href="dxf/discus-nest-sheet-6.dxf">sheet 6</a> <a href="dxf/discus-nest-sheet-7.dxf">sheet 7</a></p>
+<div class="grid"><img src="nest-sheet-1.png" alt="Nest sheet 1"><img src="nest-sheet-2.png" alt="Nest sheet 2"><img src="nest-sheet-3.png" alt="Nest sheet 3"><img src="nest-sheet-4.png" alt="Nest sheet 4"><img src="nest-sheet-5.png" alt="Nest sheet 5"><img src="nest-sheet-6.png" alt="Nest sheet 6"><img src="nest-sheet-7.png" alt="Nest sheet 7"></div></section>
+<section id="steps"><h1>Build steps: portable folding discus / shot put ring</h1>
+<p>Read CONCEPT.md and DESIGN.md first. Work on a flat floor. Two people are needed to move a half.</p>
+<h2>Cut</h2>
+<ol>
+<li>Check the marine plywood thickness with calipers at several spots. The rim is one layer of this ply, and that thickness sets the recess. It must end up between 17 and 19 mm after coating (NFHS max 19 mm; WA 14 to 26 mm). If the ply is thinner than 17.5 mm, stop and ask before cutting the rim.</li>
+<li>Cut a small test piece to find the number of laser passes that cuts through cleanly.</li>
+<li>Cut sheets 1 to 7 from <code>dxf/</code>. Keep the labels.</li>
+<li>Check: every part matches its label and has no burn-through on the face that will be the top.</li>
+</ol>
+<h2>Build each half</h2>
+<ol>
+<li>Lay D1A flat, top face down, on a flat surface. Glue and screw the ribs underneath: fold-edge ribs R1A1 and R1A2 along the straight edge, ring ribs, radial ribs and centre ribs. Do the same for D1B.</li>
+<li>Fit the outer segments D2-1 to D2-4 to D1A, and D2-5 to D2-8 to D1B. Put splice plates P1 under each seam and screw them from below.</li>
+<li>Check flatness: lay a 4 ft straightedge across each seam in several directions. Seams must be flush within 1 mm. Sand high spots.</li>
+<li>Glue and screw the rim pieces M1 from below, with the rim inside edge at radius 1250 mm from the centre.</li>
+</ol>
+<h2>Join the halves</h2>
+<ol>
+<li>Put the two halves together, top up, with a 2 mm gap at the fold line. Clamp them flat.</li>
+<li>Drill the dowel holes in the fold-edge ribs and fit the 4 dowel pairs.</li>
+<li>Screw the piano hinge under both fold-edge ribs. Fit the 4 draw latches.</li>
+<li>Check: open and close the ring 3 times. The seam must stay flush within 1 mm, with no lip.</li>
+</ol>
+<h2>Holes and hardware</h2>
+<ol>
+<li>Drill the 12 drain holes (12 mm) just inside the rim, the 8 stake holes (20 mm) in the apron, and the threaded-insert holes for the shot insert and toeboard.</li>
+<li>Fit the tee nuts and 8 leveling feet. Put pads under the feet.</li>
+<li>Fit the strap handles.</li>
+</ol>
+<h2>Check the size</h2>
+<ol>
+<li>Find the centre. Measure the discus inside diameter at 4 or more directions, including across the fold. Target 2500 mm, within ±3 mm.</li>
+<li>Check the recess at 8 points around the rim. Target 18 mm, allowed 17 to 19 mm.</li>
+</ol>
+<h2>Coat</h2>
+<ol>
+<li>Sand, then seal every face and edge (edges twice).</li>
+<li>Roll polyaspartic, broadcast grit to refusal, sweep, then topcoat. See DESIGN.md.</li>
+<li>Paint the rim white on the top and inside.</li>
+<li>Check the recess again after coating.</li>
+</ol>
+<h2>Shot insert and toeboard</h2>
+<ol>
+<li>Coat the insert pieces S1. Paint the tops grey or blue and the inner edges white.</li>
+<li>Drop the insert in and bolt each piece down. Measure the shot inside diameter at 4 or more directions. Target 2133.6 mm, within ±3 mm.</li>
+<li>Laminate T1-1 to T1-6 into the toeboard, clamp, and plane to 102 mm high. Paint it white.</li>
+<li>Bolt the toeboard at the front, centred, with its inner face on the inside edge of the insert. Check: inside arc length 4 ft (1219 mm), height 102 mm above the shot surface.</li>
+</ol>
+<h2>Set up on grass</h2>
+<ol>
+<li>Mow short and scrape high spots. Unfold the ring, close the latches.</li>
+<li>Level with a 4 ft level in several directions, adjusting the feet.</li>
+<li>Drive the 8 stakes at an angle outward.</li>
+<li>Lay the white line boards L1 to L4 on the left-right diameter, outside the rim.</li>
+<li>Final check: diameters, flush seams, level, stakes tight, drains clear.</li>
+</ol></section>
+</main>
+<script>
+const front=document.getElementById('front'), lbl=document.getElementById('lbl');
+const B=id=>document.getElementById(id);
+let folded=false, shot=false;
+function upd(){
+  front.style.transform = folded ? 'scale(1,-1)' : 'none';
+  document.querySelectorAll('.shot').forEach(g=>g.setAttribute('opacity', shot && !folded ? 1 : 0));
+  lbl.textContent = (folded?'Folded':'Open') + ': ' + (shot?'shot put':'discus');
+  B('bOpen').classList.toggle('on',!folded); B('bFold').classList.toggle('on',folded);
+  B('bDiscus').classList.toggle('on',!shot); B('bShot').classList.toggle('on',shot);
+}
+B('bOpen').onclick=()=>{folded=false;upd()}; B('bFold').onclick=()=>{folded=true;upd()};
+B('bDiscus').onclick=()=>{shot=false;upd()}; B('bShot').onclick=()=>{shot=true;upd()};
+upd();
+</script>
+</body></html>
