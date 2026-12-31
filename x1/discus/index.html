@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Portable discus / shot put ring v2.1 - X1</title>
+<title>Portable discus / shot put ring v2.2 - X1</title>
 <style>
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d1d1f;background:#fafafa;line-height:1.5}
 header{background:#1f3b2d;color:#fff;padding:18px 16px}
@@ -16,7 +16,7 @@ button.on{background:#1f3b2d;color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .defaults{background:#eaf4ff;border-left:5px solid #2b6ca3;padding:10px 14px;border-radius:8px}
 </style></head><body>
-<header><h1>Portable discus ring that converts to shot put - v2.1</h1>
+<header><h1>Portable discus ring that converts to shot put - v2.2</h1>
 <div>Six 60-degree sections, lighter and cheaper than v1, fits an 8 ft truck bed. Designed to NFHS rules. Nothing purchased.</div></header>
 <main>
 <section class="defaults"><h2>Defaults for Corey (change in the morning)</h2>
@@ -134,7 +134,7 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <td>Plywood</td>
 <td><strong>Exterior-grade ply</strong> (1/2 in deck and ribs, 3/4 in rim, insert and toeboard)</td>
-<td>Marine ply upgrade, about <strong>+$746</strong> (estimate)</td>
+<td>Marine ply upgrade, about <strong>+$910</strong> (estimate)</td>
 </tr>
 <tr>
 <td>Use</td>
@@ -161,8 +161,8 @@ button.on{background:#1f3b2d;color:#fff}
 <h2>Design</h2>
 <ul>
 <li><strong>Deck:</strong> 1/2 in (12 mm) exterior plywood.</li>
-<li><strong>Ribs:</strong> 12 mm ply on edge, 50 mm tall. Concentric arc ribs about 220 mm apart, plus edge ribs along each joint. Long ribs have lightening slots.</li>
-<li><strong>Stiffness check:</strong> 1/2 in ply deck, 1.5 kN point load, plate on a rib grid. Modelled as a simply supported square panel (conservative, since glued ribs act more like fixed edges). With E about 6 GPa: spacing 200 mm gives 0.73 mm deflection, 220 mm gives about 0.9 mm, 250 mm gives 1.15 mm. <strong>Rib spacing is set at about 220 mm, so deflection stays at or under 1 mm.</strong> 3/8 in ply would need about 150 mm spacing, so it was not used.</li>
+<li><strong>Ribs:</strong> 12 mm ply on edge, 50 mm tall. v2.2 cuts the arc ribs as 50 mm wide curved strips. Arc-rib centres are at radii 330, 390, 550, 690, 770, 880, 990, 1060 and 1210 mm, so the largest centre spacing is 160 mm. Each section has edge ribs plus four intermediate radial ribs at 12, 24, 36 and 48 degrees. Ribs meet with half-lap notches. Long ribs have lightening slots.</li>
+<li><strong>Stiffness check:</strong> 1/2 in ply deck, 1.5 kN point load, plate on a rib grid. Modelled as a simply supported square panel (conservative, since glued ribs act more like fixed edges). With E about 6 GPa: spacing 200 mm gives 0.73 mm deflection, 220 mm gives about 0.9 mm, 250 mm gives 1.15 mm. The old 220 mm spacing gave a dynamic estimate of 1.33 mm. v2.2 reduces the largest arc-rib spacing to 160 mm. 3/8 in ply would need about 150 mm spacing, so it was not used.</li>
 <li><strong>Rim and recess:</strong> 3/4 in (18 mm) rim on top of the deck gives the 18 mm recess. NFHS max 19 mm; WA 14 to 26 mm. Same rules as v1, see <code>../v1/CONCEPT.md</code>.</li>
 <li><strong>Shot insert:</strong> 6 pieces of 3/4 in ply, one per section, split on the section joints (v1 had 8). Bolted down with countersunk bolts.</li>
 <li><strong>Toeboard:</strong> 6 layers of 3/4 in ply, NFHS size, bolted on for shot only.</li>
@@ -194,27 +194,27 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <td>Weight per piece</td>
 <td>about 97 lb (44 kg) per half</td>
-<td>about <strong>18 lb (8 kg) of ply per section</strong>, about 22 lb with hardware and coating</td>
+<td>about <strong>29 lb (13.2 kg) of ply per section</strong>, including its rim and shot-insert piece, about 33 lb with hardware and coating</td>
 </tr>
 <tr>
 <td>Total ring weight (ply)</td>
 <td>about 82 kg</td>
-<td>about <strong>48 kg</strong></td>
+<td>about <strong>89 kg</strong></td>
 </tr>
 <tr>
 <td>Parts</td>
 <td>84</td>
-<td>82 (not fewer; the split into sections adds ribs and joints)</td>
+<td>130</td>
 </tr>
 <tr>
 <td>Sheets</td>
 <td>7 marine 3/4 in</td>
-<td><strong>8 exterior</strong> (5 of 1/2 in, 3 of 3/4 in), v2.1 layout</td>
+<td><strong>10 exterior</strong> (7 of 1/2 in, 3 of 3/4 in), v2.2 layout</td>
 </tr>
 <tr>
 <td>Cost estimate</td>
 <td>about $1,922</td>
-<td>about <strong>$1,173</strong> exterior (see BOM-V2.md)</td>
+<td>about <strong>$1,249</strong> exterior (see BOM-V2.md)</td>
 </tr>
 <tr>
 <td>Transport size</td>
@@ -231,16 +231,17 @@ button.on{background:#1f3b2d;color:#fff}
 <p>Weights assume exterior ply at about 540 kg/m3 and are estimates within about 15%.</p>
 <h2>Open items</h2>
 <ul>
-<li>The A1-A5 arc rib DXFs are flat 12 mm wide strips. See DEFLECTION.md before cutting: those supports need to be made 50 mm deep, or the first section tested as cut.</li>
-<li>Deflection is calculated, not tested. The dynamic estimate is 1.33 mm between ribs. Check the first section.</li>
-</ul></section>
+<li>Arc ribs are now 50 mm wide strips in the cut files. Half-lap slot width is drawn at 12.1 mm and must be reset to measured stock + 0.1 mm.</li>
+<li>Deflection is calculated, not tested. Check the first section.</li>
+<li>Sheet 7 is mostly empty: three straight ribs. A tighter layout might save that sheet, but it was not found with the fixed layout.</li>
+</ul><p><img src="v22-rib-detail.png" alt="v2.2 rib detail"></p></section>
 <section id="seams"><h1>Seams and the three-piece comparison - v2.1</h1>
 <p><strong>Default remains v2: six 60-degree sections.</strong> Each is about 22 lb and one person can carry it.</p>
 <h2>How each seam stays flush and locked</h2>
 <p>v2.1 changes the connection so each section <strong>drops straight down</strong> onto its neighbour. The old horizontal dowels made the last section of the circle hard to slide in from two sides.</p>
 <ol>
-<li><strong>Splice ledge under the seam.</strong> Each seam has three aluminium flat-bar splice plates, 3 mm thick × 60 mm wide × 160 mm long, at radii 440, 660 and 1100 mm. Cut matching shallow notches in the top edges of the two edge ribs so the plates sit tight against the underside of both decks. Fix each plate permanently under one section with two screws; the other 80 mm projects under the next section. The neighbouring section rests on this ledge, which keeps the two edges at the same height.</li>
-<li><strong>Dowel pairs.</strong> The inner and outer splice plates (440 and 1100 mm) each carry a <strong>pair of vertical 8 mm steel dowels</strong>, 30 mm apart. Two pairs per seam stop the sections sliding along the seam and rotating. Pins project 6 mm into 8 mm deep blind holes in the underside of the neighbouring 12 mm deck. Chamfer the pin ends.</li>
+<li><strong>Splice ledge under the seam.</strong> Each seam has three aluminium flat-bar splice plates, 3 mm thick × 60 mm wide × 160 mm long, at radii 470, 620 and 1135 mm. Cut matching shallow notches in the top edges of the two edge ribs so the plates sit tight against the underside of both decks. Fix each plate permanently under one section with two screws; the other 80 mm projects under the next section. The neighbouring section rests on this ledge, which keeps the two edges at the same height.</li>
+<li><strong>Dowel pairs.</strong> The inner and outer splice plates (470 and 1135 mm) each carry a <strong>pair of vertical 8 mm steel dowels</strong>, 30 mm apart. Two pairs per seam stop the sections sliding along the seam and rotating. Pins project 6 mm into 8 mm deep blind holes in the underside of the neighbouring 12 mm deck. Chamfer the pin ends.</li>
 <li><strong>Locking.</strong> Two under-deck cam bolts per seam, one at each dowel plate, pass up through the splice plate into threaded inserts in the neighbouring deck. Turn them a quarter turn from underneath. While fitting a section, leave its outer end raised slightly, reach under and lock the cams before lowering and leveling.</li>
 <li><strong>Seam inside each section.</strong> The inner and outer deck pieces of each section are permanently glued to the P1-P6 plywood splice plates before coating.</li>
 </ol>
@@ -367,16 +368,19 @@ button.on{background:#1f3b2d;color:#fff}
 </tbody>
 </table>
 <p>Three tilted sections fit between the wheel wells at about <strong>40°</strong>, standing roughly <strong>42 in</strong> high. That is well above a normal pickup bed side, so they need a rack or strong straps and can rock in transit. The long side is about 85.7 in in this orientation, inside the 96 in bed length.</p>
-<p><strong>Verdict:</strong> keep the six-section v2. The three-piece option saves a few minutes of setup and halves the number of removable seams, but it needs two people to carry it and only fits the truck when tilted. It does not clearly win.</p><p><a href="SEAMS.md">Open seams file</a></p></section><section id="deflection"><h1>Deck deflection - v2.1</h1>
+<p><strong>Verdict:</strong> keep the six-section v2. The three-piece option saves a few minutes of setup and halves the number of removable seams, but it needs two people to carry it and only fits the truck when tilted. It does not clearly win.</p>
+<h2>v2.2 rib change and splice positions</h2>
+<p>The added arc ribs occupy radii 390, 690 and 1060 mm. The old splice-ledge positions 440, 660 and 1100 mm would overlap those ribs, so the three ledges move to <strong>470, 620 and 1135 mm</strong>, in the gaps between arc ribs. The ledge size and hardware do not change.</p><p><a href="SEAMS.md">Open seams file</a></p></section><section id="deflection"><h1>Deck deflection - v2.2</h1>
 <h2>Inputs</h2>
 <ul>
 <li>Deck: 12 mm (1/2 in) exterior plywood, as cut.</li>
-<li>Arc ribs: centred at radii 330, 550, 770, 990 and 1210 mm, so <strong>220 mm centre to centre</strong>. Edge ribs run along both radial edges.</li>
+<li>Arc ribs are now 50 mm wide curved strips, stood on edge, so they are <strong>50 mm tall</strong> and 12 mm thick. Centres are at radii <strong>330, 390, 550, 690, 770, 880, 990, 1060 and 1210 mm</strong>. The largest centre-to-centre spacing is <strong>160 mm</strong> (390 to 550, and 1060 to 1210).</li>
+<li>Each section has radial edge ribs plus <strong>four intermediate radial ribs</strong> at 12, 24, 36 and 48 degrees. The largest arc-rib span between radial supports is <strong>12 degrees</strong>, about <strong>253 mm</strong> at radius 1210 mm.</li>
 <li>Plywood modulus: <strong>E = 6,000 MPa (6 GPa), a conservative assumed value</strong>. The USDA <a href="https://research.fs.usda.gov/treesearch/62200">Wood Handbook</a> is the general reference for wood properties; clear dry Douglas fir is much stiffer along the grain (about 13 GPa). Exterior plywood has cross-plies, knots and possible moisture, so a lower value is used. Poisson ratio 0.30.</li>
 <li>Load: <strong>1.5 kN point load</strong> at mid-span between ribs. Dynamic factor <strong>1.5</strong>, giving <strong>2.25 kN</strong>.</li>
-<li>The ribs are assumed to hold the deck without moving for the local deck calculation. Gluing between deck and ribs gives some extra stiffness; it is ignored here.</li>
+<li>Gluing between deck and ribs gives some extra stiffness; it is ignored here. Rib bending uses the rib alone, not a composite T-beam.</li>
 </ul>
-<h2>Calculation</h2>
+<h2>Local deck calculation</h2>
 <p>Plate rigidity:</p>
 <p><strong>D = E t³ / [12 (1 − ν²)] = 6,000 × 12³ / [12 × (1 − 0.30²)] = 949,450 N·mm per mm.</strong></p>
 <p>Simply supported square plate, central point load (standard approximation):</p>
@@ -386,7 +390,8 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <th>Case</th>
 <th style="text-align: right;">Load</th>
-<th style="text-align: right;">Prediction at 220 mm</th>
+<th style="text-align: right;">v2.1 at 220 mm</th>
+<th style="text-align: right;">v2.2 at 160 mm</th>
 </tr>
 </thead>
 <tbody>
@@ -394,39 +399,54 @@ button.on{background:#1f3b2d;color:#fff}
 <td>Static plate</td>
 <td style="text-align: right;">1,500 N</td>
 <td style="text-align: right;">0.89 mm</td>
+<td style="text-align: right;"><strong>0.47 mm</strong></td>
 </tr>
 <tr>
-<td><strong>Dynamic plate, factor 1.5</strong></td>
-<td style="text-align: right;"><strong>2,250 N</strong></td>
+<td>Dynamic plate, factor 1.5</td>
+<td style="text-align: right;">2,250 N</td>
 <td style="text-align: right;"><strong>1.33 mm</strong></td>
+<td style="text-align: right;"><strong>0.70 mm</strong></td>
 </tr>
 <tr>
 <td>150 kg person, standing still</td>
 <td style="text-align: right;">1,472 N</td>
 <td style="text-align: right;">0.87 mm</td>
-</tr>
-<tr>
-<td>Conservative one-way strip, 220 mm wide, static</td>
-<td style="text-align: right;">1,500 N</td>
-<td style="text-align: right;">1.75 mm</td>
-</tr>
-<tr>
-<td>Conservative one-way strip, dynamic</td>
-<td style="text-align: right;">2,250 N</td>
-<td style="text-align: right;">2.63 mm</td>
+<td style="text-align: right;"><strong>0.46 mm</strong></td>
 </tr>
 </tbody>
 </table>
-<p>One-way check: <strong>δ = P L³ / (48 E I)</strong>, with <strong>I = b t³ / 12 = 220 × 12³ / 12 = 31,680 mm⁴</strong>.</p>
-<h2>Result</h2>
-<p>Under a static 1.5 kN load, the 220 mm plate model predicts <strong>0.89 mm</strong>, just under 1 mm. With the 1.5 dynamic factor it predicts <strong>1.33 mm</strong>, which is <strong>over 1 mm</strong>. The design therefore has little margin. To bring the dynamic plate result to 1 mm, reduce the rib spacing to about <strong>190 mm</strong> (220 × √(1 / 1.33)).</p>
-<p><strong>Important check of the current cut files:</strong> the A1-A5 arc ribs in the DXFs are flat curved strips only 12 mm wide, cut from 12 mm plywood. Laid flat, they are only 12 mm deep. The calculation above assumes they fully support the deck. Before cutting the full set, make these supports 50 mm deep, for example by cutting straight on-edge cross ribs of 12 × 50 mm, or test the first section as cut. Only the two radial edge ribs (E1, E2) are drawn as 50 mm deep on-edge strips. This correction is <strong>not yet included</strong> in the v2.1 nesting.</p>
-<p>The centre region from the apex to the first arc rib is 330 mm long, although it narrows between the two edge ribs. Include that spot in the test.</p>
+<p>The v2.1 dynamic figure of <strong>1.33 mm was above 1 mm</strong>. The static pass criterion, 150 kg and ≤ 1 mm, still held at 0.87 mm. The closer arc ribs bring the dynamic plate figure to <strong>0.70 mm</strong>, under 1 mm.</p>
+<p>One more radial rib per section would not have done this. It shortens the span along the arc, but the deck span between arc ribs would stay 220 mm.</p>
+<h2>Do the ribs hold the deck up?</h2>
+<p>The earlier calculation assumed the ribs do not move. That assumption did <strong>not</strong> hold for the old layout, even after making the arc ribs 50 mm tall: each arc rib spanned the whole section, about 1,180 mm at radius 1210 mm, between the two edge ribs.</p>
+<p>With four intermediate radial ribs, the outer arc-rib span is about 253 mm. Rib alone, <strong>I = 12 × 50³ / 12 = 125,000 mm⁴</strong>.</p>
+<p><strong>δ = P L³ / (48 E I)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Load on one arc rib</th>
+<th style="text-align: right;">Rib deflection at mid-span</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>750 N, about half of 1.5 kN, load midway between arc ribs</td>
+<td style="text-align: right;"><strong>0.34 mm</strong></td>
+</tr>
+<tr>
+<td>1,500 N, load directly over the rib</td>
+<td style="text-align: right;"><strong>0.68 mm</strong></td>
+</tr>
+</tbody>
+</table>
+<p>So the corrected ribs are useful supports, but not perfectly rigid. A dial indicator referenced to the floor measures deck deflection plus rib movement. Midway between arc ribs, that sum is about <strong>0.47 + 0.34 = 0.81 mm</strong> static, still under 1 mm. A straightedge resting on the deck above the ribs measures the local deck deflection only.</p>
+<p>The centre region from the apex to the first arc rib is 330 mm long, but the radial ribs converge there, so the sideways span is small. Include that spot in the test.</p>
 <h2>First-section test</h2>
 <p>Do this on Q1 after its glue has cured, before cutting or assembling the rest if possible.</p>
 <ol>
 <li>Set Q1 on all its leveling feet on a flat, hard floor. Put a straightedge across the section and mark the midpoint between each pair of arc ribs, the centre region, and the curved seam between the inner and outer deck pieces.</li>
-<li>Find the worst spot: it is expected to be midway between two arc ribs, near the middle of the section. Put a dial indicator under or beside that spot, referenced to the floor or to a straightedge spanning the ribs. If using a straightedge, measure the gap with feeler gauges.</li>
+<li>Find the worst spot. Check both midway between arc ribs and directly over an arc rib, midway between radial ribs.</li>
+<li>Put a dial indicator under or beside that spot, referenced to the floor. If using a straightedge, measure the gap with feeler gauges, and note that this does not include rib movement.</li>
 <li>Zero the gauge with no load.</li>
 <li>Have a person of about <strong>150 kg</strong>, or a person plus a weighted pack totaling 150 kg, stand on one foot at the marked spot for 30 seconds. Use a helper to steady them. Don't have anyone stand there if it feels unsafe; use stacked sandbags on a 150 × 150 mm pad instead and note the difference.</li>
 <li>Read the deflection while loaded. Remove the load and check that the deck returns to zero.</li>
@@ -435,13 +455,13 @@ button.on{background:#1f3b2d;color:#fff}
 </ol>
 <h3>Pass criteria</h3>
 <ul>
-<li><strong>≤ 1 mm</strong> local deflection under the 150 kg static load at the worst spot.</li>
+<li><strong>≤ 1 mm</strong> deflection under the 150 kg static load at the worst spot, including rib movement if measured from the floor.</li>
 <li>Returns to within <strong>0.2 mm</strong> of zero after unloading.</li>
 <li><strong>No audible creak or crack.</strong></li>
 <li><strong>No seam step over 0.5 mm</strong>, and no new gap over 1 mm.</li>
 <li>No visible splitting, glue separation or loosening of ribs.</li>
 </ul>
-<p>If any item fails, add ribs or change to thicker plywood, then repeat the test before making the other five sections. Since the calculated dynamic deflection is above 1 mm, plan to add intermediate ribs if the first test is close to the limit.</p><p><a href="DEFLECTION.md">Open deflection file</a></p></section><section id="bom"><h1>v2.1 priced BOM (estimates, no purchases)</h1>
+<p>If any item fails, add ribs or change to thicker plywood, then repeat the test before making the other five sections.</p><p><a href="DEFLECTION.md">Open deflection file</a></p></section><section id="bom"><h1>v2.2 priced BOM (estimates, no purchases)</h1>
 <p>Estimates in USD, 2026-12-31, before tax and delivery. Home Depot and Lowe's pages returned 403 to the box earlier, so prices are estimates. Reused from v1 where valid.</p>
 <table>
 <thead>
@@ -456,9 +476,9 @@ button.on{background:#1f3b2d;color:#fff}
 <tbody>
 <tr>
 <td>1/2 in exterior plywood, 4x8</td>
-<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
 <td style="text-align: right;">$38</td>
-<td style="text-align: right;">$190</td>
+<td style="text-align: right;">$266</td>
 <td>HD / Lowe's, estimate</td>
 </tr>
 <tr>
@@ -575,11 +595,13 @@ button.on{background:#1f3b2d;color:#fff}
 </tr>
 </tbody>
 </table>
-<p><strong>Estimated total, exterior ply default: about $1,172.80.</strong> v2 was about $1,289. Tighter nesting saves $134 in plywood; the revised seam hardware adds $18.</p>
-<p><strong>Marine upgrade:</strong> marine ply about $120 (1/2 in) and $160 (3/4 in) per sheet, so 5 x $120 + 3 x $160 = $1,080 instead of $334. <strong>Delta about +$746.</strong></p>
-<p>Test panel materials are separate, see TEST-PANEL.md.</p><p><a href="BOM-V2.md">Open BOM file</a></p></section>
-<section id="cut"><h1>v2.1 cut list and nesting</h1>
-<p>82 parts on 8 sheets: sheets 1-5 are 1/2 in (12 mm) exterior ply, sheets 6-8 are 3/4 in (18 mm) exterior ply. Checked with shapely: all parts inside the sheet with a 12 mm margin and at least 6 mm apart. See <code>v2-nest-check.txt</code>.</p>
+<p><strong>Estimated total, exterior ply default: about $1,248.80.</strong> v2.1 was about $1,172.80. Correcting the arc ribs to 50 mm wide strips and adding radial ribs and closer arc ribs adds two 1/2 in sheets, <strong>+$76</strong>.</p>
+<p><strong>Marine upgrade:</strong> marine ply about $120 (1/2 in) and $160 (3/4 in) per sheet, so 7 x $120 + 3 x $160 = $1,320 instead of $410. <strong>Delta about +$910.</strong></p>
+<p>Test panel materials are separate, see TEST-PANEL.md.</p>
+<p><strong>Weight:</strong> plywood per section, including its rim piece and shot-insert piece, is about <strong>13.2 kg (29 lb)</strong>, up from about 10.2 kg (22.5 lb) on the same basis. With hardware and coating, estimate about <strong>33 lb</strong> per section. Still a one-person carry. Total plywood is about 89 kg.</p><p><a href="BOM-V2.md">Open BOM file</a></p></section>
+<section id="cut"><h1>v2.2 cut list and nesting</h1>
+<p>130 parts on 10 sheets: sheets 1-7 are 1/2 in (12 mm) exterior ply, sheets 8-10 are 3/4 in (18 mm) exterior ply. Checked with shapely: all parts inside the sheet with a 12 mm margin and at least 6 mm apart. See v2-nest-check.txt.</p>
+<p>The sheet count went <strong>up from 8 to 10</strong>. The arc ribs are now 50 mm wide strips, and each section also has four intermediate radial ribs and four added arc ribs. Sheet 7 holds only three straight ribs that did not fit in the gaps on sheets 5 and 6.</p>
 <table>
 <thead>
 <tr>
@@ -602,12 +624,17 @@ button.on{background:#1f3b2d;color:#fff}
 <tr>
 <td>Q<em>-E1, Q</em>-E2</td>
 <td style="text-align: right;">12</td>
-<td>radial edge ribs</td>
+<td>radial edge ribs, 50 mm tall, half-lap notches on the top edge</td>
 </tr>
 <tr>
-<td>Q*-A1 .. A5</td>
-<td style="text-align: right;">30</td>
-<td>arc ribs</td>
+<td>Q*-R1 .. R4</td>
+<td style="text-align: right;">24</td>
+<td>intermediate radial ribs, 50 mm tall, at 12, 24, 36 and 48 degrees</td>
+</tr>
+<tr>
+<td>Q*-A1 .. A9</td>
+<td style="text-align: right;">54</td>
+<td>arc ribs, 50 mm wide curved strips, stood on edge so they are 50 mm tall. Centres at radii 330, 390, 550, 690, 770, 880, 990, 1060 and 1210 mm</td>
 </tr>
 <tr>
 <td>P1 .. P6</td>
@@ -636,8 +663,11 @@ button.on{background:#1f3b2d;color:#fff}
 </tr>
 </tbody>
 </table>
-<p>DXFs: <code>dxf-v2/v2-nest-sheet-1.dxf</code> .. <code>dxf-v2/v2-nest-sheet-8.dxf</code>.</p>
-<p>The inner deck sectors are interleaved. Curved parts are stacked closer than their bounding boxes. All 12 mm parts are on 12 mm sheets.</p><p>DXF: <a href="dxf-v2/v2-nest-sheet-1.dxf">sheet 1</a> <a href="dxf-v2/v2-nest-sheet-2.dxf">sheet 2</a> <a href="dxf-v2/v2-nest-sheet-3.dxf">sheet 3</a> <a href="dxf-v2/v2-nest-sheet-4.dxf">sheet 4</a> <a href="dxf-v2/v2-nest-sheet-5.dxf">sheet 5</a> <a href="dxf-v2/v2-nest-sheet-6.dxf">sheet 6</a> <a href="dxf-v2/v2-nest-sheet-7.dxf">sheet 7</a> <a href="dxf-v2/v2-nest-sheet-8.dxf">sheet 8</a></p><div class="grid"><img src="v2-nest-sheet-1.png" alt="Nest sheet 1"><img src="v2-nest-sheet-2.png" alt="Nest sheet 2"><img src="v2-nest-sheet-3.png" alt="Nest sheet 3"><img src="v2-nest-sheet-4.png" alt="Nest sheet 4"><img src="v2-nest-sheet-5.png" alt="Nest sheet 5"><img src="v2-nest-sheet-6.png" alt="Nest sheet 6"><img src="v2-nest-sheet-7.png" alt="Nest sheet 7"><img src="v2-nest-sheet-8.png" alt="Nest sheet 8"></div></section>
+<p>DXFs: dxf-v2/v2-nest-sheet-1.dxf through dxf-v2/v2-nest-sheet-10.dxf.</p>
+<h2>Rib check against the cross-section</h2>
+<p>The cross-section shows arc ribs <strong>50 mm tall</strong> and <strong>12 mm thick</strong>, standing on edge. Each arc rib is cut as a curved strip <strong>50 mm wide</strong> in the sheet plane. Stood on edge, that 50 mm becomes the height and the 12 mm sheet thickness becomes the rib thickness.</p>
+<p>Checked on the source geometry for all 54 arc ribs: the radial width is 50 mm away from notches and lightening slots. All 36 straight ribs (12 edge ribs and 24 intermediate radial ribs) are 50 mm tall. Every DXF outline area matches its source part.</p>
+<p>Half-laps: slot width is <strong>measured stock + 0.1 mm</strong>, drawn at 12.1 mm for nominal 12 mm ply. Depth is 25 mm. Arc-rib notches open on the inner curved edge, which is installed downward. Radial-rib notches open on the top edge, against the deck. Lightening slots are cut where the gap between notches is long enough, matching the edge ribs.</p><p>DXF: <a href="dxf-v2/v2-nest-sheet-1.dxf">sheet 1</a> <a href="dxf-v2/v2-nest-sheet-2.dxf">sheet 2</a> <a href="dxf-v2/v2-nest-sheet-3.dxf">sheet 3</a> <a href="dxf-v2/v2-nest-sheet-4.dxf">sheet 4</a> <a href="dxf-v2/v2-nest-sheet-5.dxf">sheet 5</a> <a href="dxf-v2/v2-nest-sheet-6.dxf">sheet 6</a> <a href="dxf-v2/v2-nest-sheet-7.dxf">sheet 7</a> <a href="dxf-v2/v2-nest-sheet-8.dxf">sheet 8</a> <a href="dxf-v2/v2-nest-sheet-9.dxf">sheet 9</a> <a href="dxf-v2/v2-nest-sheet-10.dxf">sheet 10</a></p><div class="grid"><img src="v2-nest-sheet-1.png" alt="Nest sheet 1"><img src="v2-nest-sheet-2.png" alt="Nest sheet 2"><img src="v2-nest-sheet-3.png" alt="Nest sheet 3"><img src="v2-nest-sheet-4.png" alt="Nest sheet 4"><img src="v2-nest-sheet-5.png" alt="Nest sheet 5"><img src="v2-nest-sheet-6.png" alt="Nest sheet 6"><img src="v2-nest-sheet-7.png" alt="Nest sheet 7"><img src="v2-nest-sheet-8.png" alt="Nest sheet 8"><img src="v2-nest-sheet-9.png" alt="Nest sheet 9"><img src="v2-nest-sheet-10.png" alt="Nest sheet 10"></div></section>
 <section id="calendar"><h1>Build calendar: v2 ring, build-ready by mid-February 2027</h1>
 <p>Assumes evening and weekend shop time. Nothing is bought yet.</p>
 <table>

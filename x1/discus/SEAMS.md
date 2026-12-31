@@ -6,8 +6,8 @@
 
 v2.1 changes the connection so each section **drops straight down** onto its neighbour. The old horizontal dowels made the last section of the circle hard to slide in from two sides.
 
-1. **Splice ledge under the seam.** Each seam has three aluminium flat-bar splice plates, 3 mm thick × 60 mm wide × 160 mm long, at radii 440, 660 and 1100 mm. Cut matching shallow notches in the top edges of the two edge ribs so the plates sit tight against the underside of both decks. Fix each plate permanently under one section with two screws; the other 80 mm projects under the next section. The neighbouring section rests on this ledge, which keeps the two edges at the same height.
-2. **Dowel pairs.** The inner and outer splice plates (440 and 1100 mm) each carry a **pair of vertical 8 mm steel dowels**, 30 mm apart. Two pairs per seam stop the sections sliding along the seam and rotating. Pins project 6 mm into 8 mm deep blind holes in the underside of the neighbouring 12 mm deck. Chamfer the pin ends.
+1. **Splice ledge under the seam.** Each seam has three aluminium flat-bar splice plates, 3 mm thick × 60 mm wide × 160 mm long, at radii 470, 620 and 1135 mm. Cut matching shallow notches in the top edges of the two edge ribs so the plates sit tight against the underside of both decks. Fix each plate permanently under one section with two screws; the other 80 mm projects under the next section. The neighbouring section rests on this ledge, which keeps the two edges at the same height.
+2. **Dowel pairs.** The inner and outer splice plates (470 and 1135 mm) each carry a **pair of vertical 8 mm steel dowels**, 30 mm apart. Two pairs per seam stop the sections sliding along the seam and rotating. Pins project 6 mm into 8 mm deep blind holes in the underside of the neighbouring 12 mm deck. Chamfer the pin ends.
 3. **Locking.** Two under-deck cam bolts per seam, one at each dowel plate, pass up through the splice plate into threaded inserts in the neighbouring deck. Turn them a quarter turn from underneath. While fitting a section, leave its outer end raised slightly, reach under and lock the cams before lowering and leveling.
 4. **Seam inside each section.** The inner and outer deck pieces of each section are permanently glued to the P1-P6 plywood splice plates before coating.
 
@@ -67,3 +67,7 @@ A 120-degree section would be twice the size, about **44 lb**, a two-person carr
 Three tilted sections fit between the wheel wells at about **40°**, standing roughly **42 in** high. That is well above a normal pickup bed side, so they need a rack or strong straps and can rock in transit. The long side is about 85.7 in in this orientation, inside the 96 in bed length.
 
 **Verdict:** keep the six-section v2. The three-piece option saves a few minutes of setup and halves the number of removable seams, but it needs two people to carry it and only fits the truck when tilted. It does not clearly win.
+
+## v2.2 rib change and splice positions
+
+The added arc ribs occupy radii 390, 690 and 1060 mm. The old splice-ledge positions 440, 660 and 1100 mm would overlap those ribs, so the three ledges move to **470, 620 and 1135 mm**, in the gaps between arc ribs. The ledge size and hardware do not change.
